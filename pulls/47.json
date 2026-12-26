@@ -1,0 +1,1666 @@
+{
+ "4701": {
+  "close": "2020-09-25T14:09:46Z",
+  "create": "2020-09-25T12:45:09Z",
+  "labels": [
+   {
+    "description": null,
+    "name": "enhancement"
+   }
+  ],
+  "merge": "2020-09-25T14:09:46Z",
+  "sha": "510b615405a6f6c578eec4b61673ae62a097e03b",
+  "userId": 52402479,
+  "userLogin": "js-org-cleanup"
+ },
+ "4702": {
+  "close": "2020-09-26T21:12:42Z",
+  "create": "2020-09-25T16:12:37Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub organisation",
+    "name": "organisation"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-09-26T21:12:42Z",
+  "sha": "b641523b6eaf9f107367029c838fc3ce74b222aa",
+  "userId": 63999920,
+  "userLogin": "kanadeCN"
+ },
+ "4703": {
+  "close": "2020-09-28T13:39:17Z",
+  "create": "2020-09-25T16:17:02Z",
+  "labels": [
+   {
+    "description": "This PR has a subdomain request that does not align with the requester or target",
+    "name": "name mismatch"
+   }
+  ],
+  "merge": null,
+  "sha": "d9d37042425a3da97895c3bffbd6ee174fc8a83f",
+  "userId": 61730913,
+  "userLogin": "0x3st"
+ },
+ "4704": {
+  "close": "2020-09-26T21:20:12Z",
+  "create": "2020-09-25T18:25:55Z",
+  "labels": [
+   {
+    "description": "This PR has a target that contains no valid content for a request",
+    "name": "no content"
+   }
+  ],
+  "merge": null,
+  "sha": "d92cca354d0677ee9cdcecc83cc7de3b9ba62148",
+  "userId": 66878793,
+  "userLogin": "VivianaPin"
+ },
+ "4705": {
+  "close": "2020-09-26T21:23:11Z",
+  "create": "2020-09-25T19:01:23Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2020-09-26T21:23:11Z",
+  "sha": "f29e95cf6fb19dd43173744f359d9435033805d9",
+  "userId": 17269580,
+  "userLogin": "cloudtom"
+ },
+ "4706": {
+  "close": "2020-09-26T21:21:27Z",
+  "create": "2020-09-25T19:43:18Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-09-26T21:21:27Z",
+  "sha": "945de8cdf0f665569e529c779972e51a92bde380",
+  "userId": 45264418,
+  "userLogin": "TkzcM"
+ },
+ "4707": {
+  "close": "2020-09-26T21:22:01Z",
+  "create": "2020-09-26T03:30:46Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-09-26T21:22:01Z",
+  "sha": "636293ee43a8f9a004819f7e72fd975289412210",
+  "userId": 6356091,
+  "userLogin": "yakeing"
+ },
+ "4708": {
+  "close": "2020-09-28T13:40:23Z",
+  "create": "2020-09-26T10:51:57Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-09-28T13:40:23Z",
+  "sha": "dca8823591d3f3059ed4c64cc32bf113a50a92a5",
+  "userId": 65041802,
+  "userLogin": "saepulfariz"
+ },
+ "4709": {
+  "close": "2020-09-28T13:41:29Z",
+  "create": "2020-09-26T12:15:52Z",
+  "labels": [
+   {
+    "description": "This PR is waiting for the GitHub Pages target to set the custom domain",
+    "name": "awaiting custom domain"
+   }
+  ],
+  "merge": null,
+  "sha": "8505ffa2e6c2aae193dd1d6214981e99a37fb181",
+  "userId": 20914307,
+  "userLogin": "ribbery009"
+ },
+ "4710": {
+  "close": "2020-09-26T21:24:56Z",
+  "create": "2020-09-26T14:09:11Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   },
+   {
+    "description": "This PR/issue is regarding making a change to an existing subdomain",
+    "name": "change"
+   }
+  ],
+  "merge": "2020-09-26T21:24:56Z",
+  "sha": "de7bc71e12106a30079cd212233683795d8fcf0a",
+  "userId": 48366954,
+  "userLogin": "sawyerbivens"
+ },
+ "4711": {
+  "close": "2020-09-28T13:43:03Z",
+  "create": "2020-09-27T03:44:53Z",
+  "labels": [
+   {
+    "description": "This PR is waiting for a response to move forward",
+    "name": "awaiting response"
+   }
+  ],
+  "merge": null,
+  "sha": "2b37f0c4566a5204db2457618549704ab68b7c85",
+  "userId": 63350810,
+  "userLogin": "kemosaf"
+ },
+ "4712": {
+  "close": "2020-09-27T18:07:31Z",
+  "create": "2020-09-27T07:16:45Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   },
+   {
+    "description": "This PR/issue is regarding making a change to an existing subdomain",
+    "name": "change"
+   }
+  ],
+  "merge": "2020-09-27T18:07:30Z",
+  "sha": "bb5a39c19ae6602938254166e0f8b1f8b9ab03ab",
+  "userId": 38025074,
+  "userLogin": "aidenybai"
+ },
+ "4714": {
+  "close": "2020-09-28T13:42:47Z",
+  "create": "2020-09-27T22:49:18Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-09-28T13:42:47Z",
+  "sha": "dfc3ea5e414ed50360900c9194b44be0e6ead302",
+  "userId": 70501605,
+  "userLogin": "Militia21"
+ },
+ "4715": {
+  "close": "2020-09-28T13:44:37Z",
+  "create": "2020-09-28T13:35:06Z",
+  "labels": [
+   {
+    "description": "This PR has a target that contains no valid content for a request",
+    "name": "no content"
+   },
+   {
+    "description": "This PR is waiting for the GitHub Pages target to set the custom domain",
+    "name": "awaiting custom domain"
+   }
+  ],
+  "merge": null,
+  "sha": "1d81464d5dcbeadfd23a519d3d8c89fe736e70fd",
+  "userId": 40657420,
+  "userLogin": "SonerOd"
+ },
+ "4716": {
+  "close": "2020-09-28T18:03:34Z",
+  "create": "2020-09-28T18:01:47Z",
+  "labels": [
+  ],
+  "merge": null,
+  "sha": "6a6006d81d998b32a10a13ea692159a4e17322da",
+  "userId": 66144754,
+  "userLogin": "ekrem35"
+ },
+ "4717": {
+  "close": "2020-09-29T14:01:02Z",
+  "create": "2020-09-29T13:13:37Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-09-29T14:01:02Z",
+  "sha": "c71bc801ea644eeb157e33e0414a2eabe5a51389",
+  "userId": 57064324,
+  "userLogin": "gears233"
+ },
+ "4719": {
+  "close": "2020-10-01T14:30:18Z",
+  "create": "2020-09-29T19:07:39Z",
+  "labels": [
+   {
+    "description": "This PR has a target that contains no valid content for a request",
+    "name": "no content"
+   }
+  ],
+  "merge": null,
+  "sha": "b277dc6da2fc029d4af28876839f4002c89561c7",
+  "userId": 66144754,
+  "userLogin": "ekrem35"
+ },
+ "4720": {
+  "close": "2020-09-30T12:24:11Z",
+  "create": "2020-09-30T00:31:43Z",
+  "labels": [
+   {
+    "description": "The page requested returns a 404 response",
+    "name": "404"
+   }
+  ],
+  "merge": null,
+  "sha": "18396c7e4f8f5b38b97ecd321e0032dd046029f6",
+  "userId": 29466935,
+  "userLogin": "milanmdev"
+ },
+ "4722": {
+  "close": "2020-09-30T14:18:05Z",
+  "create": "2020-09-30T12:53:32Z",
+  "labels": [
+   {
+    "description": "This PR has a target that contains no valid content for a request",
+    "name": "no content"
+   }
+  ],
+  "merge": null,
+  "sha": "daf85754ac2842da34b3ab586ad46a6f3122979c",
+  "userId": 61730913,
+  "userLogin": "0x3st"
+ },
+ "4723": {
+  "close": "2020-10-02T19:22:53Z",
+  "create": "2020-10-01T00:22:43Z",
+  "labels": [
+   {
+    "description": "",
+    "name": "invalid"
+   }
+  ],
+  "merge": null,
+  "sha": "f4a7bef34fd67de4f02a442c52763d4f3fe2cc3f",
+  "userId": 45861163,
+  "userLogin": "xgarciadevs"
+ },
+ "4724": {
+  "close": "2020-10-01T14:33:08Z",
+  "create": "2020-10-01T10:50:14Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2020-10-01T14:33:08Z",
+  "sha": "55f21f75826fc397248dca0922c33f5c25172f45",
+  "userId": 55266496,
+  "userLogin": "xhemj"
+ },
+ "4725": {
+  "close": "2020-10-02T12:06:55Z",
+  "create": "2020-10-01T14:58:21Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-10-02T12:06:55Z",
+  "sha": "c877fcdadfbc2c9620d5a13e86dffcde2b48c661",
+  "userId": 176620,
+  "userLogin": "matteobruni"
+ },
+ "4726": {
+  "close": "2020-10-02T12:07:19Z",
+  "create": "2020-10-01T20:31:02Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-10-02T12:07:19Z",
+  "sha": "87faf0ac677ee797b4d14262a70f445d01d157fa",
+  "userId": 33930946,
+  "userLogin": "mrtampan"
+ },
+ "4727": {
+  "close": "2020-10-02T12:04:47Z",
+  "create": "2020-10-02T07:16:17Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-10-02T12:04:47Z",
+  "sha": "db108650d7213cf92731adba74487cba8135c33b",
+  "userId": 2250252,
+  "userLogin": "nderscore"
+ },
+ "4728": {
+  "close": "2020-10-03T17:58:42Z",
+  "create": "2020-10-02T14:06:28Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding making a change to an existing subdomain",
+    "name": "change"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2020-10-03T17:58:42Z",
+  "sha": "073a6a0f04b51f5461ce696f9a330ef716cb1ca1",
+  "userId": 33841775,
+  "userLogin": "ardasoyturk"
+ },
+ "4729": {
+  "close": "2020-10-03T18:00:10Z",
+  "create": "2020-10-02T15:37:13Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-10-03T18:00:10Z",
+  "sha": "dcd6e12ffbf5e1a01bf22d5981838b39987471c7",
+  "userId": 59809478,
+  "userLogin": "Syn9673"
+ },
+ "4730": {
+  "close": "2020-10-03T18:01:26Z",
+  "create": "2020-10-02T19:26:42Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2020-10-03T18:01:26Z",
+  "sha": "25aafcb4834d3b79f2269aed322f353336edb07b",
+  "userId": 45861163,
+  "userLogin": "xgarciadevs"
+ },
+ "4731": {
+  "close": "2020-10-03T18:03:07Z",
+  "create": "2020-10-02T21:55:14Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-10-03T18:03:07Z",
+  "sha": "0fb0024387db74b8905ed0b018ba9badd2f50b0b",
+  "userId": 61112938,
+  "userLogin": "ArturoMauricioDev"
+ },
+ "4732": {
+  "close": "2020-10-04T18:14:45Z",
+  "create": "2020-10-03T02:01:35Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-10-04T18:14:45Z",
+  "sha": "8370dc0c4a759d5422072a2f5bd7c8397b7dc3c3",
+  "userId": 71807554,
+  "userLogin": "icesjs"
+ },
+ "4733": {
+  "close": "2020-10-09T12:34:12Z",
+  "create": "2020-10-03T04:23:40Z",
+  "labels": [
+   {
+    "description": "This PR is waiting for the GitHub Pages target to set the custom domain",
+    "name": "awaiting custom domain"
+   }
+  ],
+  "merge": null,
+  "sha": "76e134c9551d9972f0099b1464baadebbc205aee",
+  "userId": 63486733,
+  "userLogin": "f1shjwj"
+ },
+ "4734": {
+  "close": "2020-10-03T18:06:52Z",
+  "create": "2020-10-03T12:57:21Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-10-03T18:06:52Z",
+  "sha": "9feac57007879511d2429f93a090a1978eb403b7",
+  "userId": 4558677,
+  "userLogin": "russellsteadman"
+ },
+ "4735": {
+  "close": "2020-10-03T18:09:39Z",
+  "create": "2020-10-03T13:09:33Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub organisation",
+    "name": "organisation"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-10-03T18:09:39Z",
+  "sha": "00e406cf644b0695ead9eaa58ca0ba5cfb7148bf",
+  "userId": 25154432,
+  "userLogin": "YunYouJun"
+ },
+ "4736": {
+  "close": "2020-10-03T18:10:33Z",
+  "create": "2020-10-03T15:02:47Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-10-03T18:10:33Z",
+  "sha": "2bc192f5b432a2ad39af8c98b8b91d8d07bc9737",
+  "userId": 18481195,
+  "userLogin": "AnTheMaker"
+ },
+ "4737": {
+  "close": "2020-10-04T18:17:14Z",
+  "create": "2020-10-04T02:43:54Z",
+  "labels": [
+   {
+    "description": "",
+    "name": "invalid"
+   },
+   {
+    "description": "This PR has a subdomain request that does not align with the requester or target",
+    "name": "name mismatch"
+   }
+  ],
+  "merge": null,
+  "sha": "77660cfb6a8e754aff2b5a5c8d6642105b2ceb8f",
+  "userId": 38835011,
+  "userLogin": "RenXusheng233"
+ },
+ "4738": {
+  "close": "2020-10-04T18:17:47Z",
+  "create": "2020-10-04T10:43:24Z",
+  "labels": [
+   {
+    "description": "This PR has a subdomain request that does not align with the requester or target",
+    "name": "name mismatch"
+   }
+  ],
+  "merge": null,
+  "sha": "2909c21a0397bc8db5223c044698b1a77e7aeca0",
+  "userId": 10137,
+  "userLogin": "ghost"
+ },
+ "4739": {
+  "close": "2020-10-05T15:23:52Z",
+  "create": "2020-10-04T13:11:37Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub organisation",
+    "name": "organisation"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-10-05T15:23:52Z",
+  "sha": "dbca153fcb2f5d6b435759c0014ef86d39e83997",
+  "userId": 51490887,
+  "userLogin": "qaxl"
+ },
+ "4740": {
+  "close": "2020-10-05T15:37:13Z",
+  "create": "2020-10-05T00:29:06Z",
+  "labels": [
+   {
+    "description": "",
+    "name": "invalid"
+   }
+  ],
+  "merge": null,
+  "sha": "1295cac038a2b141f9be985337d3bf8cec8e6f3b",
+  "userId": 19942092,
+  "userLogin": "argaghulamahmad"
+ },
+ "4741": {
+  "close": "2020-10-05T15:26:15Z",
+  "create": "2020-10-05T05:18:42Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR/issue is regarding removing an existing subdomain",
+    "name": "remove"
+   }
+  ],
+  "merge": "2020-10-05T15:26:15Z",
+  "sha": "f438f573362aa437b425667e07d78bd925cc7154",
+  "userId": 65230979,
+  "userLogin": "javvamhanx"
+ },
+ "4742": {
+  "close": "2020-10-05T15:28:38Z",
+  "create": "2020-10-05T10:43:53Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-10-05T15:28:38Z",
+  "sha": "308c4c3a799cbb04f9c0b8d6c86547aad49279f7",
+  "userId": 19285461,
+  "userLogin": "esmadrider"
+ },
+ "4743": {
+  "close": "2020-10-05T15:31:05Z",
+  "create": "2020-10-05T13:44:36Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding making a change to an existing subdomain",
+    "name": "change"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2020-10-05T15:31:05Z",
+  "sha": "2e21c0e71009d1ce9814b4b39b28fd30b3590325",
+  "userId": 19942092,
+  "userLogin": "argaghulamahmad"
+ },
+ "4744": {
+  "close": "2020-10-05T15:29:22Z",
+  "create": "2020-10-05T13:46:44Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2020-10-05T15:29:22Z",
+  "sha": "f4f7392e82e649a2403c9c09cc66cacc8a15078b",
+  "userId": 19942092,
+  "userLogin": "argaghulamahmad"
+ },
+ "4745": {
+  "close": "2020-10-05T15:35:56Z",
+  "create": "2020-10-05T15:17:10Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-10-05T15:35:56Z",
+  "sha": "5c25b25bb9a49a7a643e134be23e4478aa6190bf",
+  "userId": 69990380,
+  "userLogin": "sunaykomarla"
+ },
+ "4746": {
+  "close": "2020-10-05T15:30:50Z",
+  "create": "2020-10-05T15:30:41Z",
+  "labels": [
+  ],
+  "merge": "2020-10-05T15:30:50Z",
+  "sha": "0cb463b2c19fe931d1c1a78b90e5dddfbc7956d9",
+  "userId": 2046274,
+  "userLogin": "indus"
+ },
+ "4747": {
+  "close": "2020-10-06T14:12:42Z",
+  "create": "2020-10-05T18:47:11Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-10-06T14:12:42Z",
+  "sha": "45c525a95cf495828dd4f2524175714f1623766f",
+  "userId": 10179626,
+  "userLogin": "janovekj"
+ },
+ "4748": {
+  "close": "2020-10-07T12:24:29Z",
+  "create": "2020-10-06T00:32:37Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2020-10-07T12:24:29Z",
+  "sha": "d1a6f07825ba3b3c69d96c101c7de752d74a72a9",
+  "userId": 19942092,
+  "userLogin": "argaghulamahmad"
+ },
+ "4749": {
+  "close": "2020-10-06T14:13:09Z",
+  "create": "2020-10-06T05:37:49Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-10-06T14:13:09Z",
+  "sha": "77ba7c8d61837a40d008a7fe7415a849c11897c0",
+  "userId": 31962034,
+  "userLogin": "wrylease"
+ },
+ "4751": {
+  "close": "2020-10-06T14:14:14Z",
+  "create": "2020-10-06T09:03:41Z",
+  "labels": [
+   {
+    "description": "This PR has a target that contains no valid content for a request",
+    "name": "no content"
+   }
+  ],
+  "merge": null,
+  "sha": "7825d8e6001950248986e89fa7194be87782c73b",
+  "userId": 20443971,
+  "userLogin": "iminfinity"
+ },
+ "4752": {
+  "close": "2020-10-07T12:25:59Z",
+  "create": "2020-10-06T14:47:49Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-10-07T12:25:59Z",
+  "sha": "6ebfde62f9bc9b84016e8bf3b9aa2bcca3fc9991",
+  "userId": 27288169,
+  "userLogin": "nishantpainter"
+ },
+ "4754": {
+  "close": "2020-10-07T08:21:33Z",
+  "create": "2020-10-07T07:18:28Z",
+  "labels": [
+  ],
+  "merge": null,
+  "sha": "876c941bd79099bb2dc49c31b7abdb498ba4a171",
+  "userId": 20443971,
+  "userLogin": "iminfinity"
+ },
+ "4755": {
+  "close": "2020-10-07T12:44:46Z",
+  "create": "2020-10-07T07:46:19Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2020-10-07T12:44:46Z",
+  "sha": "61f53ff0d2db98448c4d0663679fef0e0a66d491",
+  "userId": 20443971,
+  "userLogin": "iminfinity"
+ },
+ "4756": {
+  "close": "2020-10-08T14:33:54Z",
+  "create": "2020-10-07T16:28:49Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-10-08T14:33:54Z",
+  "sha": "a2bec243e39320a6e785edbced5f5b46e8711f4f",
+  "userId": 55116398,
+  "userLogin": "dylanjamesdev"
+ },
+ "4757": {
+  "close": "2020-10-08T14:34:18Z",
+  "create": "2020-10-07T17:36:17Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding removing an existing subdomain",
+    "name": "remove"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2020-10-08T14:34:18Z",
+  "sha": "53e426364b2f6d3b9e484c0bb20e47fcfc644eb4",
+  "userId": 10137,
+  "userLogin": "ghost"
+ },
+ "4758": {
+  "close": "2020-10-08T14:34:53Z",
+  "create": "2020-10-07T19:13:53Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-10-08T14:34:52Z",
+  "sha": "b294f0c0743c355f8f2e09669030a54e58c6fb47",
+  "userId": 70404616,
+  "userLogin": "ANONYM-ANONYM"
+ },
+ "4759": {
+  "close": "2020-10-07T19:33:52Z",
+  "create": "2020-10-07T19:31:07Z",
+  "labels": [
+   {
+    "description": "",
+    "name": "invalid"
+   }
+  ],
+  "merge": null,
+  "sha": "1ddcb427bd2bab4a2bbc2cce3db9f7b28ee8e804",
+  "userId": 41220974,
+  "userLogin": "RajNandigalla"
+ },
+ "4760": {
+  "close": "2020-10-09T13:09:59Z",
+  "create": "2020-10-07T19:40:15Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2020-10-09T13:09:59Z",
+  "sha": "3cb974ea2231e63a9a61fa4720e5b799cffd912d",
+  "userId": 41220974,
+  "userLogin": "RajNandigalla"
+ },
+ "4761": {
+  "close": "2020-10-11T16:38:15Z",
+  "create": "2020-10-08T03:21:42Z",
+  "labels": [
+   {
+    "description": "This PR has a target that contains no valid content for a request",
+    "name": "no content"
+   }
+  ],
+  "merge": null,
+  "sha": "9360190fb6333dda0d49ae6708a4804dc1473886",
+  "userId": 72530274,
+  "userLogin": "flucts"
+ },
+ "4762": {
+  "close": "2020-10-08T14:35:22Z",
+  "create": "2020-10-08T03:34:52Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-10-08T14:35:22Z",
+  "sha": "b2c469070245078525e279527aaababdc129ed32",
+  "userId": 46487476,
+  "userLogin": "vimal-verma"
+ },
+ "4763": {
+  "close": "2020-10-08T14:39:23Z",
+  "create": "2020-10-08T09:13:40Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2020-10-08T14:39:23Z",
+  "sha": "518f480ef4c1958f7f3ac7de4a09d8591840b1a1",
+  "userId": 55266496,
+  "userLogin": "xhemj"
+ },
+ "4764": {
+  "close": "2020-10-09T13:13:27Z",
+  "create": "2020-10-08T15:39:09Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-10-09T13:13:27Z",
+  "sha": "4dc7bbeb8d6f3e630e342506824bd73e5d7eb0d6",
+  "userId": 65052071,
+  "userLogin": "xkhilv"
+ },
+ "4765": {
+  "close": "2020-10-09T13:13:55Z",
+  "create": "2020-10-08T17:52:01Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-10-09T13:13:55Z",
+  "sha": "d1a6750bf0d2bf9524e8453c4a1d53ff2c1d6a4c",
+  "userId": 6546609,
+  "userLogin": "cadox8"
+ },
+ "4766": {
+  "close": "2020-10-11T16:40:24Z",
+  "create": "2020-10-09T02:28:11Z",
+  "labels": [
+   {
+    "description": "This PR is waiting for a response to move forward",
+    "name": "awaiting response"
+   }
+  ],
+  "merge": null,
+  "sha": "d3e897690083d4bfe35ff4d399a0f7f426a15266",
+  "userId": 16400144,
+  "userLogin": "xaoxuu"
+ },
+ "4767": {
+  "close": "2020-10-09T13:12:15Z",
+  "create": "2020-10-09T05:38:55Z",
+  "labels": [
+   {
+    "description": "This PR is waiting for a response to move forward",
+    "name": "awaiting response"
+   }
+  ],
+  "merge": null,
+  "sha": "abbd9c1639610796a82fb7f4b3f478d356e7cc18",
+  "userId": 25857822,
+  "userLogin": "TaconeoMental"
+ },
+ "4768": {
+  "close": "2020-10-09T13:14:23Z",
+  "create": "2020-10-09T11:17:56Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   }
+  ],
+  "merge": "2020-10-09T13:14:23Z",
+  "sha": "dc30c979a39b1e1d5ee820fc6de5cced1960236c",
+  "userId": 9113726,
+  "userLogin": "mrnonz"
+ },
+ "4769": {
+  "close": "2020-10-09T13:15:01Z",
+  "create": "2020-10-09T13:07:27Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   },
+   {
+    "description": "This PR/issue is regarding removing an existing subdomain",
+    "name": "remove"
+   }
+  ],
+  "merge": "2020-10-09T13:15:01Z",
+  "sha": "76a7803b6268fc1c47b2966d484b69d37ca8fcf0",
+  "userId": 49693820,
+  "userLogin": "naveen521kk"
+ },
+ "4770": {
+  "close": "2020-10-11T16:39:24Z",
+  "create": "2020-10-09T14:39:07Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub organisation",
+    "name": "organisation"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-10-11T16:39:24Z",
+  "sha": "c28425df5c70177938bcb1c990684d7459440015",
+  "userId": 1054229,
+  "userLogin": "mikabytes"
+ },
+ "4771": {
+  "close": "2020-10-11T16:49:54Z",
+  "create": "2020-10-09T15:34:14Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-10-11T16:49:54Z",
+  "sha": "f68538d9ff626185d298cea555c9995e54334324",
+  "userId": 25857822,
+  "userLogin": "TaconeoMental"
+ },
+ "4772": {
+  "close": "2020-10-12T13:52:14Z",
+  "create": "2020-10-09T16:34:45Z",
+  "labels": [
+   {
+    "description": "This PR is waiting for the GitHub Pages target to set the custom domain",
+    "name": "awaiting custom domain"
+   }
+  ],
+  "merge": null,
+  "sha": "00dd2e5444c57ba8bf1733dccdf3d10f91f06f9b",
+  "userId": 19309658,
+  "userLogin": "dipo1"
+ },
+ "4773": {
+  "close": "2020-10-12T13:47:50Z",
+  "create": "2020-10-10T03:57:04Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub organisation",
+    "name": "organisation"
+   }
+  ],
+  "merge": "2020-10-12T13:47:50Z",
+  "sha": "4932b0f63a4873c1c8629f2b77bee1be0988269b",
+  "userId": 537848,
+  "userLogin": "kevindra"
+ },
+ "4774": {
+  "close": "2020-10-11T16:45:42Z",
+  "create": "2020-10-10T05:41:29Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2020-10-11T16:45:42Z",
+  "sha": "31231eede13e67ab91fd670607bbea1f041f51e1",
+  "userId": 26346802,
+  "userLogin": "HCLonely"
+ },
+ "4775": {
+  "close": "2020-10-11T15:35:32Z",
+  "create": "2020-10-10T18:14:06Z",
+  "labels": [
+  ],
+  "merge": null,
+  "sha": "984e1bf4cbcc1902b23db5ad44eecd3286e745f3",
+  "userId": 63350810,
+  "userLogin": "kemosaf"
+ },
+ "4776": {
+  "close": "2020-10-11T12:39:17Z",
+  "create": "2020-10-11T02:20:27Z",
+  "labels": [
+   {
+    "description": "",
+    "name": "invalid"
+   }
+  ],
+  "merge": null,
+  "sha": "106845ca698599077f11666752a446f05db31b24",
+  "userId": 30528433,
+  "userLogin": "hifocus"
+ },
+ "4777": {
+  "close": "2020-10-11T16:46:08Z",
+  "create": "2020-10-11T10:41:13Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-10-11T16:46:08Z",
+  "sha": "0bba10972b536992447fd611151bc4b3dbb218ec",
+  "userId": 36534987,
+  "userLogin": "Ulferno"
+ },
+ "4778": {
+  "close": "2020-10-11T17:58:44Z",
+  "create": "2020-10-11T12:23:03Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding a target on a GitHub organisation",
+    "name": "organisation"
+   },
+   {
+    "description": "This PR/issue is regarding making a change to an existing subdomain",
+    "name": "change"
+   }
+  ],
+  "merge": "2020-10-11T17:58:44Z",
+  "sha": "9cf6f1cc0b445754cf137b54236857e820549525",
+  "userId": 2841780,
+  "userLogin": "AnandChowdhary"
+ },
+ "4779": {
+  "close": "2020-10-11T16:48:31Z",
+  "create": "2020-10-11T12:53:51Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   }
+  ],
+  "merge": "2020-10-11T16:48:30Z",
+  "sha": "ef6290f353eb3c12fa36ba9c5fa1e3f0141315b6",
+  "userId": 10618799,
+  "userLogin": "akhyarrh"
+ },
+ "4781": {
+  "close": "2020-10-11T20:33:15Z",
+  "create": "2020-10-11T19:11:44Z",
+  "labels": [
+  ],
+  "merge": null,
+  "sha": "c55a4121d08517ec40064d7d0ca625df84c43674",
+  "userId": 61718408,
+  "userLogin": "jerryzhangdev"
+ },
+ "4782": {
+  "close": "2020-10-14T13:44:21Z",
+  "create": "2020-10-11T20:36:12Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2020-10-14T13:44:20Z",
+  "sha": "6b42c20d8be905eb0cb18078702602e510507043",
+  "userId": 61718408,
+  "userLogin": "jerryzhangdev"
+ },
+ "4783": {
+  "close": "2020-10-13T12:09:49Z",
+  "create": "2020-10-11T20:38:41Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub organisation",
+    "name": "organisation"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-10-13T12:09:49Z",
+  "sha": "c43113c1e294df259cfe32970102a58eab39bb03",
+  "userId": 552629,
+  "userLogin": "lovasoa"
+ },
+ "4784": {
+  "close": "2020-10-12T13:48:26Z",
+  "create": "2020-10-12T06:37:14Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-10-12T13:48:26Z",
+  "sha": "72e1016ab7c94b695fe3f505056abb1584bbd4cb",
+  "userId": 72717918,
+  "userLogin": "Jose-QS"
+ },
+ "4785": {
+  "close": "2020-10-13T13:41:07Z",
+  "create": "2020-10-12T12:41:31Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding making a change to an existing subdomain",
+    "name": "change"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2020-10-13T13:41:07Z",
+  "sha": "ea1a5394456058a82fd3bfdd8c02091c9b62425a",
+  "userId": 1096340,
+  "userLogin": "danielkcz"
+ },
+ "4786": {
+  "close": "2020-10-13T13:39:52Z",
+  "create": "2020-10-12T18:49:23Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2020-10-13T13:39:51Z",
+  "sha": "3204071607a9d7d4a23fcc69159480f27e13cc08",
+  "userId": 30528433,
+  "userLogin": "hifocus"
+ },
+ "4787": {
+  "close": "2020-10-13T12:17:11Z",
+  "create": "2020-10-12T18:52:15Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding making a change to an existing subdomain",
+    "name": "change"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2020-10-13T12:17:11Z",
+  "sha": "59bdac6d5fcabf65b620e2c94944f5772003da62",
+  "userId": 30528433,
+  "userLogin": "hifocus"
+ },
+ "4788": {
+  "close": "2020-10-13T12:18:29Z",
+  "create": "2020-10-13T09:30:30Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-10-13T12:18:29Z",
+  "sha": "235700a716be3fadb1f137f0bcdde30ac871ecf9",
+  "userId": 70501605,
+  "userLogin": "Militia21"
+ },
+ "4789": {
+  "close": "2020-10-14T13:45:54Z",
+  "create": "2020-10-13T13:46:50Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2020-10-14T13:45:54Z",
+  "sha": "055a7deb01d74da7794f5488050f0bcfa7cfa896",
+  "userId": 166921,
+  "userLogin": "bebraw"
+ },
+ "4790": {
+  "close": "2020-10-13T22:25:39Z",
+  "create": "2020-10-13T14:56:57Z",
+  "labels": [
+   {
+    "description": "This PR is waiting for a response to move forward",
+    "name": "awaiting response"
+   }
+  ],
+  "merge": null,
+  "sha": "2b58005aaa5bd9f54a2af6a4d3c34d39cd139c95",
+  "userId": 63999920,
+  "userLogin": "kanadeCN"
+ },
+ "4791": {
+  "close": "2020-10-14T13:48:10Z",
+  "create": "2020-10-13T22:08:32Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2020-10-14T13:48:10Z",
+  "sha": "6cbd0d09dfc0bb4b39ee9a09beb731f7f0920410",
+  "userId": 3986618,
+  "userLogin": "johnyrokita"
+ },
+ "4793": {
+  "close": "2020-10-14T09:17:44Z",
+  "create": "2020-10-14T05:57:30Z",
+  "labels": [
+   {
+    "description": "",
+    "name": "invalid"
+   }
+  ],
+  "merge": null,
+  "sha": "faacd984c9c730870cc1c908bebb6d525f74d460",
+  "userId": 50113417,
+  "userLogin": "wonderest"
+ },
+ "4794": {
+  "close": "2020-10-14T13:47:40Z",
+  "create": "2020-10-14T08:26:14Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2020-10-14T13:47:40Z",
+  "sha": "3f2f1bc8844a3c155213524794505add4eee7fff",
+  "userId": 3274850,
+  "userLogin": "geekdada"
+ },
+ "4795": {
+  "close": "2020-10-14T13:49:13Z",
+  "create": "2020-10-14T09:23:51Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   }
+  ],
+  "merge": "2020-10-14T13:49:13Z",
+  "sha": "91eb7578aafb06d34edbdbf8e5079ba04ed5a400",
+  "userId": 50113417,
+  "userLogin": "wonderest"
+ },
+ "4796": {
+  "close": "2020-10-15T13:45:42Z",
+  "create": "2020-10-14T15:13:27Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding making a change to an existing subdomain",
+    "name": "change"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2020-10-15T13:45:42Z",
+  "sha": "9428388b1bf2c9c7b35274784783be038b9a925e",
+  "userId": 43916344,
+  "userLogin": "windium"
+ },
+ "4797": {
+  "close": "2020-10-14T15:20:36Z",
+  "create": "2020-10-14T15:17:43Z",
+  "labels": [
+  ],
+  "merge": null,
+  "sha": "89e11976cc21b89a288e6cfbc6138c0bf570ef5a",
+  "userId": 50018633,
+  "userLogin": "elevenski"
+ },
+ "4798": {
+  "close": "2020-10-15T13:47:12Z",
+  "create": "2020-10-14T15:50:46Z",
+  "labels": [
+   {
+    "description": "This PR has a target that contains no valid content for a request",
+    "name": "no content"
+   }
+  ],
+  "merge": null,
+  "sha": "74e249c31ddbc6a89f5f8730f9319fce98f28fef",
+  "userId": 50018633,
+  "userLogin": "elevenski"
+ },
+ "4799": {
+  "close": "2020-10-15T13:48:30Z",
+  "create": "2020-10-14T17:34:53Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding removing an existing subdomain",
+    "name": "remove"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2020-10-15T13:48:30Z",
+  "sha": "76cf3af21564bad825f23de22518069dcb88aa93",
+  "userId": 65052071,
+  "userLogin": "xkhilv"
+ }
+}

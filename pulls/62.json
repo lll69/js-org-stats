@@ -1,0 +1,1628 @@
+{
+ "6200": {
+  "close": "2021-07-27T19:17:43Z",
+  "create": "2021-07-27T17:23:25Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "490f42aec9c252b53811da221bd789749cbe3166",
+  "userId": 83258662,
+  "userLogin": "NawrasseDahman"
+ },
+ "6201": {
+  "close": "2021-07-28T14:42:23Z",
+  "create": "2021-07-27T17:35:54Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2021-07-28T14:42:23Z",
+  "sha": "a9e73edbc082994bf77bc616622842cedd0ecccb",
+  "userId": 61620631,
+  "userLogin": "R4356th"
+ },
+ "6202": {
+  "close": "2021-07-27T18:19:16Z",
+  "create": "2021-07-27T18:14:03Z",
+  "labels": [
+  ],
+  "merge": null,
+  "sha": "e44ca0e7536941c01d3409b338b7ebbf45b77387",
+  "userId": 72723052,
+  "userLogin": "colderryboy"
+ },
+ "6203": {
+  "close": "2021-07-28T14:42:50Z",
+  "create": "2021-07-27T18:22:09Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub organisation",
+    "name": "organisation"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2021-07-28T14:42:50Z",
+  "sha": "663e8b12d64f7a85f5cfc28feabd074cd130ee85",
+  "userId": 72723052,
+  "userLogin": "colderryboy"
+ },
+ "6204": {
+  "close": "2021-07-28T14:43:13Z",
+  "create": "2021-07-28T00:52:56Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub organisation",
+    "name": "organisation"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2021-07-28T14:43:13Z",
+  "sha": "bf3bc78e308c472c837145dfcf29a91f3e8248db",
+  "userId": 122831,
+  "userLogin": "coolaj86"
+ },
+ "6205": {
+  "close": "2021-07-28T14:47:10Z",
+  "create": "2021-07-28T12:23:30Z",
+  "labels": [
+   {
+    "description": null,
+    "name": "enhancement"
+   }
+  ],
+  "merge": "2021-07-28T14:47:10Z",
+  "sha": "d17c5334e4b53abc7e70a4cd0b1610c9200ef7b1",
+  "userId": 122831,
+  "userLogin": "coolaj86"
+ },
+ "6206": {
+  "close": "2021-07-29T15:25:30Z",
+  "create": "2021-07-28T16:37:24Z",
+  "labels": [
+   {
+    "description": "",
+    "name": "invalid"
+   }
+  ],
+  "merge": null,
+  "sha": "85d07af96fa35d89be06b406314cf0ed13008020",
+  "userId": 26833060,
+  "userLogin": "xicilion"
+ },
+ "6207": {
+  "close": "2021-07-30T12:06:54Z",
+  "create": "2021-07-29T05:54:17Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding making a change to an existing subdomain",
+    "name": "change"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   },
+   {
+    "description": "The page requested returns a 404 response",
+    "name": "404"
+   }
+  ],
+  "merge": "2021-07-30T12:06:54Z",
+  "sha": "488a01a7d4fbcf5d1e5273d2c67f4d0eb5a5d7a7",
+  "userId": 17222836,
+  "userLogin": "okikio"
+ },
+ "6208": {
+  "close": "2021-07-29T15:18:30Z",
+  "create": "2021-07-29T08:28:37Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2021-07-29T15:18:30Z",
+  "sha": "0d2353b7bcf8add773b47fa83e0155594bc11def",
+  "userId": 60037058,
+  "userLogin": "Derpinou"
+ },
+ "6210": {
+  "close": "2021-07-30T12:07:35Z",
+  "create": "2021-07-30T05:43:28Z",
+  "labels": [
+   {
+    "description": "This PR is waiting for a response to move forward",
+    "name": "awaiting response"
+   }
+  ],
+  "merge": null,
+  "sha": "13604dcbda68a3b579644bf70dabaf611be7c949",
+  "userId": 9464690,
+  "userLogin": "wes337"
+ },
+ "6211": {
+  "close": "2021-07-31T18:39:44Z",
+  "create": "2021-07-30T07:54:16Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2021-07-31T18:39:44Z",
+  "sha": "d28f36ca29f5858e7259e64e63cce6e76fd94ae6",
+  "userId": 68606364,
+  "userLogin": "umutfahriozkan"
+ },
+ "6212": {
+  "close": "2021-07-31T18:42:17Z",
+  "create": "2021-07-31T05:57:30Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub organisation",
+    "name": "organisation"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2021-07-31T18:42:17Z",
+  "sha": "1fa5238a2952079e65e7ac0fee95d05c0e23e3c5",
+  "userId": 69136448,
+  "userLogin": "infinitytmbots"
+ },
+ "6213": {
+  "close": "2021-07-31T18:44:50Z",
+  "create": "2021-07-31T16:56:25Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2021-07-31T18:44:50Z",
+  "sha": "635da6f52fa19fbc5d6bbc5918077f31c1a09b7a",
+  "userId": 72879799,
+  "userLogin": "arnav-kr"
+ },
+ "6214": {
+  "close": "2021-07-31T18:46:10Z",
+  "create": "2021-07-31T17:04:08Z",
+  "labels": [
+   {
+    "description": null,
+    "name": "enhancement"
+   }
+  ],
+  "merge": "2021-07-31T18:46:10Z",
+  "sha": "9ae0a7f79a99af0f1801c97439e75e057dfbb7ec",
+  "userId": 12371363,
+  "userLogin": "MattIPv4"
+ },
+ "6215": {
+  "close": "2021-08-01T13:06:37Z",
+  "create": "2021-08-01T12:52:44Z",
+  "labels": [
+   {
+    "description": "",
+    "name": "invalid"
+   }
+  ],
+  "merge": null,
+  "sha": "0d594999f7c5baf00a0f7b62ecf022f8fbd03d98",
+  "userId": 58028353,
+  "userLogin": "patrick60814"
+ },
+ "6216": {
+  "close": "2021-08-02T12:19:46Z",
+  "create": "2021-08-01T13:00:47Z",
+  "labels": [
+   {
+    "description": "",
+    "name": "invalid"
+   }
+  ],
+  "merge": null,
+  "sha": "d253d1977b3392834b2cb4244651105b55ffbea8",
+  "userId": 58028353,
+  "userLogin": "patrick60814"
+ },
+ "6220": {
+  "close": "2021-08-02T09:38:07Z",
+  "create": "2021-08-02T07:27:14Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "441bc269fca3971e348eb4637a1a0a4be762d82a",
+  "userId": 17986122,
+  "userLogin": "hu-qi"
+ },
+ "6221": {
+  "close": "2021-08-02T13:40:30Z",
+  "create": "2021-08-02T12:24:11Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "e8139bde9dee9ef15d87e8d3dba7ebd48525dd7b",
+  "userId": 58028353,
+  "userLogin": "patrick60814"
+ },
+ "6222": {
+  "close": "2021-08-03T14:18:35Z",
+  "create": "2021-08-02T12:30:52Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2021-08-03T14:18:35Z",
+  "sha": "7054ed84db8c94c3bba1c1704e95c80788bdb60e",
+  "userId": 32879598,
+  "userLogin": "ranjithrd"
+ },
+ "6223": {
+  "close": "2021-08-03T14:20:40Z",
+  "create": "2021-08-03T03:40:54Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2021-08-03T14:20:40Z",
+  "sha": "ebe9a88aa374533ee42fbfa3ceb6e3d9b4ab61d6",
+  "userId": 33676,
+  "userLogin": "cassiozen"
+ },
+ "6224": {
+  "close": "2021-08-03T11:08:42Z",
+  "create": "2021-08-03T11:02:48Z",
+  "labels": [
+  ],
+  "merge": null,
+  "sha": null,
+  "userId": 10137,
+  "userLogin": "ghost"
+ },
+ "6225": {
+  "close": "2021-08-04T04:09:04Z",
+  "create": "2021-08-04T02:28:33Z",
+  "labels": [
+  ],
+  "merge": null,
+  "sha": "e96782d6bb67cd68541a3aa2ac8802bcebeed780",
+  "userId": 10137,
+  "userLogin": "ghost"
+ },
+ "6226": {
+  "close": "2021-08-05T07:40:30Z",
+  "create": "2021-08-04T04:05:59Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "a8cf63ef2945fa09e18935a823a9d27e879b1e95",
+  "userId": 10137,
+  "userLogin": "ghost"
+ },
+ "6227": {
+  "close": "2021-08-06T13:23:49Z",
+  "create": "2021-08-04T20:25:20Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub organisation",
+    "name": "organisation"
+   }
+  ],
+  "merge": "2021-08-06T13:23:49Z",
+  "sha": "06342191b831377f284a01ec6558cf16842ba52f",
+  "userId": 55121845,
+  "userLogin": "Quantalabs"
+ },
+ "6228": {
+  "close": "2021-08-05T08:58:42Z",
+  "create": "2021-08-05T06:48:08Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "9ae81a124e4dd5f372b49483ccd38cc55daa4cf2",
+  "userId": 55053424,
+  "userLogin": "arpitBhalla"
+ },
+ "6229": {
+  "close": "2021-08-05T14:46:56Z",
+  "create": "2021-08-05T07:01:50Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub organisation",
+    "name": "organisation"
+   }
+  ],
+  "merge": "2021-08-05T14:46:56Z",
+  "sha": "9712ef6ff59ed8bac641a11ad22c9f82c4f7fc95",
+  "userId": 8216630,
+  "userLogin": "chenshenhai"
+ },
+ "6230": {
+  "close": "2021-08-05T14:48:46Z",
+  "create": "2021-08-05T09:54:54Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "4b92cd22948a9c03ba8ac1c4a8f7de8b38265a39",
+  "userId": 86469621,
+  "userLogin": "iamthecloverly"
+ },
+ "6231": {
+  "close": "2021-08-05T14:47:30Z",
+  "create": "2021-08-05T13:46:34Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2021-08-05T14:47:30Z",
+  "sha": "a4ba942e3ea23960039f40a666fc5d91accd3043",
+  "userId": 70576469,
+  "userLogin": "AssassinAguilar"
+ },
+ "6232": {
+  "close": "2021-08-05T14:48:25Z",
+  "create": "2021-08-05T14:16:08Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2021-08-05T14:48:24Z",
+  "sha": "b66a79b1801cd6d61ffeed4ae4af5c9c8847ef1a",
+  "userId": 67121014,
+  "userLogin": "sujalgoel"
+ },
+ "6233": {
+  "close": "2021-08-06T13:23:19Z",
+  "create": "2021-08-05T22:22:19Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "48d085198d63020c662fcd100f60cf8df47ffea7",
+  "userId": 62278645,
+  "userLogin": "LucasFeli"
+ },
+ "6234": {
+  "close": "2021-08-07T18:35:52Z",
+  "create": "2021-08-06T05:37:54Z",
+  "labels": [
+   {
+    "description": "This PR is waiting for a response to move forward",
+    "name": "awaiting response"
+   }
+  ],
+  "merge": null,
+  "sha": "4bd5ee7f4c3ce78b7b12860e8c4d48b95df5afd5",
+  "userId": 12578483,
+  "userLogin": "Leref"
+ },
+ "6235": {
+  "close": "2021-08-08T17:19:22Z",
+  "create": "2021-08-06T15:53:38Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2021-08-08T17:19:22Z",
+  "sha": "a2fa74d4843f71b0c23bdc86d8b4aa29d64fc03e",
+  "userId": 64089164,
+  "userLogin": "develop331"
+ },
+ "6236": {
+  "close": "2021-08-08T17:20:31Z",
+  "create": "2021-08-07T11:25:19Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2021-08-08T17:20:31Z",
+  "sha": "d16adc5ca6eae47961574c23a7edb9d46d43c877",
+  "userId": 779047,
+  "userLogin": "remcohaszing"
+ },
+ "6238": {
+  "close": "2021-08-08T17:21:53Z",
+  "create": "2021-08-08T13:52:52Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding making a change to an existing subdomain",
+    "name": "change"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2021-08-08T17:21:53Z",
+  "sha": "71944603b82473a23eee6f6fd7c122f8bd5a9426",
+  "userId": 45114019,
+  "userLogin": "Lebyy"
+ },
+ "6239": {
+  "close": "2021-08-10T18:32:26Z",
+  "create": "2021-08-08T14:32:35Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub organisation",
+    "name": "organisation"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2021-08-10T18:32:26Z",
+  "sha": "f3530c1598f500b1ecbc3c49ff1bdf56b4d72dfc",
+  "userId": 81070048,
+  "userLogin": "leecheeyong"
+ },
+ "6240": {
+  "close": "2021-08-08T17:59:21Z",
+  "create": "2021-08-08T17:56:27Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "73c75c13a7daa3707658e799738d792d68d5f578",
+  "userId": 83518257,
+  "userLogin": "exitcas"
+ },
+ "6241": {
+  "close": "2021-08-09T18:56:07Z",
+  "create": "2021-08-09T03:49:19Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "fe896c4a3fc95544fcd37bb4967582b419114f2c",
+  "userId": 88617446,
+  "userLogin": "repojs"
+ },
+ "6242": {
+  "close": "2021-08-09T18:57:34Z",
+  "create": "2021-08-09T05:36:25Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2021-08-09T18:57:34Z",
+  "sha": "b251ad4587bcf9697c144dd6f5b564e439d0c0a6",
+  "userId": 10026019,
+  "userLogin": "joe223"
+ },
+ "6243": {
+  "close": "2021-08-10T18:34:52Z",
+  "create": "2021-08-09T11:33:56Z",
+  "labels": [
+   {
+    "description": "",
+    "name": "invalid"
+   }
+  ],
+  "merge": null,
+  "sha": "1ba3ee4773d6c5f793e26f400c4ba9beaa773701",
+  "userId": 68658005,
+  "userLogin": "oscarbrehier"
+ },
+ "6244": {
+  "close": "2021-08-10T09:43:46Z",
+  "create": "2021-08-10T08:58:01Z",
+  "labels": [
+  ],
+  "merge": null,
+  "sha": "e33d728271b1a821610d91f3867378b5b1329057",
+  "userId": 68373699,
+  "userLogin": "DET171"
+ },
+ "6245": {
+  "close": "2021-08-11T06:48:52Z",
+  "create": "2021-08-10T09:43:14Z",
+  "labels": [
+   {
+    "description": "This PR has a subdomain request that does not align with the requester or target",
+    "name": "name mismatch"
+   }
+  ],
+  "merge": null,
+  "sha": "1cf49892613f1176a11489a5051fc74eefc3fbe6",
+  "userId": 68373699,
+  "userLogin": "DET171"
+ },
+ "6246": {
+  "close": "2021-08-11T18:56:40Z",
+  "create": "2021-08-10T22:00:33Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub organisation",
+    "name": "organisation"
+   }
+  ],
+  "merge": "2021-08-11T18:56:40Z",
+  "sha": "f210962d1bbe3b1c3bceccafee57786bfa31402e",
+  "userId": 25191575,
+  "userLogin": "peilingjiang"
+ },
+ "6247": {
+  "close": "2021-08-11T10:26:44Z",
+  "create": "2021-08-11T06:03:25Z",
+  "labels": [
+   {
+    "description": "This PR was made between incorrect branches on the repository",
+    "name": "branch error"
+   }
+  ],
+  "merge": null,
+  "sha": null,
+  "userId": 71052363,
+  "userLogin": "bas1csyntax"
+ },
+ "6248": {
+  "close": "2021-08-12T04:08:03Z",
+  "create": "2021-08-11T06:50:20Z",
+  "labels": [
+   {
+    "description": "This PR has a subdomain request that does not align with the requester or target",
+    "name": "name mismatch"
+   }
+  ],
+  "merge": null,
+  "sha": "d5b816609a836d4b152e430a2d2f1a9186c8ba5f",
+  "userId": 68373699,
+  "userLogin": "DET171"
+ },
+ "6249": {
+  "close": "2021-08-12T19:20:36Z",
+  "create": "2021-08-12T11:54:38Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding making a change to an existing subdomain",
+    "name": "change"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2021-08-12T19:20:36Z",
+  "sha": "66b26cc8a7babae6a3a0b0516bacaec3901fa484",
+  "userId": 32825326,
+  "userLogin": "ttttmr"
+ },
+ "6250": {
+  "close": "2021-08-12T13:37:37Z",
+  "create": "2021-08-12T13:35:57Z",
+  "labels": [
+  ],
+  "merge": null,
+  "sha": "6988edcd668bdc7a2fbe59d0116aae51a3a783e9",
+  "userId": 19869367,
+  "userLogin": "CamWang"
+ },
+ "6251": {
+  "close": "2021-08-12T19:22:26Z",
+  "create": "2021-08-12T13:40:20Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2021-08-12T19:22:26Z",
+  "sha": "797be904e3b688300736b2ec2581568c05c87d9c",
+  "userId": 19869367,
+  "userLogin": "CamWang"
+ },
+ "6252": {
+  "close": "2021-08-14T17:03:44Z",
+  "create": "2021-08-13T19:49:43Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2021-08-14T17:03:43Z",
+  "sha": "567df22758c8cd28e7061a4bf6ce321eb2e3afb2",
+  "userId": 64556847,
+  "userLogin": "azawat7"
+ },
+ "6253": {
+  "close": "2021-08-14T17:04:16Z",
+  "create": "2021-08-13T19:57:46Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2021-08-14T17:04:16Z",
+  "sha": "cefd1462ac9e4c48220ce31cfdd6fda563869160",
+  "userId": 1063164,
+  "userLogin": "scarych"
+ },
+ "6254": {
+  "close": "2021-08-14T22:23:05Z",
+  "create": "2021-08-14T00:41:33Z",
+  "labels": [
+   {
+    "description": "This PR has a target that contains no valid content for a request",
+    "name": "no content"
+   }
+  ],
+  "merge": null,
+  "sha": "161fc1d2e898c46cbf300a1099929b80161d58dd",
+  "userId": 42877289,
+  "userLogin": "Ashp116"
+ },
+ "6255": {
+  "close": "2021-08-15T18:54:08Z",
+  "create": "2021-08-14T19:27:13Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2021-08-15T18:54:08Z",
+  "sha": "a09a617c0af3afdacad14e108da84dd55fd0edf4",
+  "userId": 975358,
+  "userLogin": "iam-medvedev"
+ },
+ "6256": {
+  "close": "2021-08-15T18:53:32Z",
+  "create": "2021-08-15T02:06:17Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "8fe51694f23dbbcc6531ebbdcfc1d0689cb6d962",
+  "userId": 30726102,
+  "userLogin": "ShaoxinLi"
+ },
+ "6257": {
+  "close": "2021-08-15T18:55:19Z",
+  "create": "2021-08-15T11:56:07Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2021-08-15T18:55:19Z",
+  "sha": "f2b9e61e9055e78c26869d9c95a4edcccf719ad9",
+  "userId": 43415449,
+  "userLogin": "AgentHackerYT"
+ },
+ "6258": {
+  "close": "2021-08-15T18:56:53Z",
+  "create": "2021-08-15T16:35:45Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   },
+   {
+    "description": "This PR/issue is regarding making a change to an existing subdomain",
+    "name": "change"
+   }
+  ],
+  "merge": "2021-08-15T18:56:52Z",
+  "sha": "9b709f3cd08932a1a668a934dc13242a20811065",
+  "userId": 30428021,
+  "userLogin": "blleng"
+ },
+ "6259": {
+  "close": "2021-08-16T11:39:07Z",
+  "create": "2021-08-16T03:14:20Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2021-08-16T11:39:07Z",
+  "sha": "21fba664106a039a11a7581c1e6d92573fc94563",
+  "userId": 32879598,
+  "userLogin": "ranjithrd"
+ },
+ "6260": {
+  "close": "2021-08-16T11:52:49Z",
+  "create": "2021-08-16T07:01:55Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": null,
+  "sha": "78db5853a4c8404581c3e5dba9c8a8c038243776",
+  "userId": 76473511,
+  "userLogin": "WhiteClueGaming"
+ },
+ "6261": {
+  "close": "2021-08-17T11:21:31Z",
+  "create": "2021-08-16T11:54:09Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2021-08-17T11:21:31Z",
+  "sha": "3ebdecbaed00896d584efda3321814887432aa6c",
+  "userId": 76473511,
+  "userLogin": "WhiteClueGaming"
+ },
+ "6262": {
+  "close": "2021-08-17T11:23:30Z",
+  "create": "2021-08-16T16:08:54Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2021-08-17T11:23:30Z",
+  "sha": "f0ae6caa2cd0967fafd7f19a0ab2a2e9310a37da",
+  "userId": 13204332,
+  "userLogin": "youngjunning"
+ },
+ "6263": {
+  "close": "2021-08-18T18:19:30Z",
+  "create": "2021-08-16T20:03:28Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub organisation",
+    "name": "organisation"
+   }
+  ],
+  "merge": "2021-08-18T18:19:30Z",
+  "sha": "474418351718a58b7b5cdc3eb6d0280056eadfe2",
+  "userId": 77924509,
+  "userLogin": "Laurenz1606"
+ },
+ "6264": {
+  "close": "2021-08-17T11:24:08Z",
+  "create": "2021-08-17T05:06:16Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2021-08-17T11:24:08Z",
+  "sha": "680fd5c25ba01b1b2d9ec953bff35f78b13838e7",
+  "userId": 7953076,
+  "userLogin": "jpbberry"
+ },
+ "6265": {
+  "close": "2021-08-18T18:20:29Z",
+  "create": "2021-08-17T12:47:04Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding a target on a GitHub organisation",
+    "name": "organisation"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   },
+   {
+    "description": "This PR/issue is regarding removing an existing subdomain",
+    "name": "remove"
+   }
+  ],
+  "merge": "2021-08-18T18:20:29Z",
+  "sha": "02b3e0a96a860aa9e3e049c9f996e2aa51a6a881",
+  "userId": 827862,
+  "userLogin": "tricoder42"
+ },
+ "6266": {
+  "close": "2021-08-18T18:21:15Z",
+  "create": "2021-08-17T23:05:37Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "9900795cccbe5fdb97b81c0eb631f1034e49c657",
+  "userId": 87399588,
+  "userLogin": "LuminaXI"
+ },
+ "6267": {
+  "close": "2021-08-18T02:13:33Z",
+  "create": "2021-08-18T00:09:21Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "4f2bee8f3092a865d0273699b534f86d68d03ca0",
+  "userId": 72887070,
+  "userLogin": "ggustavoap"
+ },
+ "6268": {
+  "close": "2021-08-18T11:27:26Z",
+  "create": "2021-08-18T04:58:09Z",
+  "labels": [
+  ],
+  "merge": null,
+  "sha": "1d7adaadc290cdbc4041439448a2e29302eb8527",
+  "userId": 77989086,
+  "userLogin": "mistermemer"
+ },
+ "6269": {
+  "close": "2021-08-18T18:22:42Z",
+  "create": "2021-08-18T07:37:02Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub organisation",
+    "name": "organisation"
+   }
+  ],
+  "merge": "2021-08-18T18:22:42Z",
+  "sha": "9b4ee3e6e59fc8cb176f5065c7f32d0f17991085",
+  "userId": 61181645,
+  "userLogin": "defiboyszn"
+ },
+ "6270": {
+  "close": "2021-08-18T18:24:56Z",
+  "create": "2021-08-18T09:01:47Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding making a change to an existing subdomain",
+    "name": "change"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2021-08-18T18:24:56Z",
+  "sha": "82671bb309c0c43108efc291d5f862c9df4abdd1",
+  "userId": 10579621,
+  "userLogin": "netnr"
+ },
+ "6271": {
+  "close": "2021-08-18T18:23:07Z",
+  "create": "2021-08-18T09:59:21Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "b2dee48c66f2d544074ff2dcbc861243e5ca1145",
+  "userId": 77989086,
+  "userLogin": "mistermemer"
+ },
+ "6272": {
+  "close": "2021-08-19T15:26:25Z",
+  "create": "2021-08-18T19:36:36Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub organisation",
+    "name": "organisation"
+   }
+  ],
+  "merge": "2021-08-19T15:26:25Z",
+  "sha": "3a2b3d374dbbd0d9da7dc7e060bbefdacd4f9e73",
+  "userId": 61181645,
+  "userLogin": "defiboyszn"
+ },
+ "6273": {
+  "close": "2021-08-19T15:28:00Z",
+  "create": "2021-08-18T23:07:53Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding making a change to an existing subdomain",
+    "name": "change"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2021-08-19T15:28:00Z",
+  "sha": "54c100643855efa3dded14646218289597ace59b",
+  "userId": 10579621,
+  "userLogin": "netnr"
+ },
+ "6274": {
+  "close": "2021-08-19T15:26:39Z",
+  "create": "2021-08-19T03:15:55Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "ae7167f44334f214ab0773836355efd3c1a185ee",
+  "userId": 56504151,
+  "userLogin": "YLL21"
+ },
+ "6275": {
+  "close": "2021-08-19T15:26:43Z",
+  "create": "2021-08-19T04:19:42Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "f855e2ac4de824a2f493312baa5655e501edd064",
+  "userId": 65553508,
+  "userLogin": "itdmgj"
+ },
+ "6276": {
+  "close": "2021-08-20T19:07:33Z",
+  "create": "2021-08-19T21:22:42Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub organisation",
+    "name": "organisation"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2021-08-20T19:07:33Z",
+  "sha": "0541367da807c5a5e3b230fe9b814b8ae21ed6db",
+  "userId": 46648824,
+  "userLogin": "unqxl"
+ },
+ "6277": {
+  "close": "2021-08-21T18:13:57Z",
+  "create": "2021-08-19T22:17:36Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding making a change to an existing subdomain",
+    "name": "change"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2021-08-21T18:13:57Z",
+  "sha": "da6ddc3b4800e45dd702c8f67174153111a0e13e",
+  "userId": 10579621,
+  "userLogin": "netnr"
+ },
+ "6278": {
+  "close": "2021-08-22T20:34:32Z",
+  "create": "2021-08-21T07:28:35Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2021-08-22T20:34:32Z",
+  "sha": "2eb387041a728040a19ae2b4e29e75ea1ed5171c",
+  "userId": 77989086,
+  "userLogin": "mistermemer"
+ },
+ "6279": {
+  "close": "2021-08-21T18:18:43Z",
+  "create": "2021-08-21T09:57:27Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub organisation",
+    "name": "organisation"
+   }
+  ],
+  "merge": "2021-08-21T18:18:43Z",
+  "sha": "aad17e4ad04ae97e73f7d150de5193bea6738267",
+  "userId": 61181645,
+  "userLogin": "defiboyszn"
+ },
+ "6280": {
+  "close": "2021-08-21T18:19:54Z",
+  "create": "2021-08-21T16:32:06Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2021-08-21T18:19:54Z",
+  "sha": "6523cf39936f943ce99b024b9dfc5b396779d5ba",
+  "userId": 975358,
+  "userLogin": "iam-medvedev"
+ },
+ "6281": {
+  "close": "2021-08-22T11:55:34Z",
+  "create": "2021-08-22T07:50:25Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "b2e2e299a795deb47e2c3d9eed3b5d5143b1a8f7",
+  "userId": 25427168,
+  "userLogin": "ly1ex"
+ },
+ "6282": {
+  "close": "2021-08-22T20:36:39Z",
+  "create": "2021-08-22T13:24:31Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub organisation",
+    "name": "organisation"
+   }
+  ],
+  "merge": "2021-08-22T20:36:39Z",
+  "sha": "69e328c673a6d47f02c33e10e2558e4cc2e57691",
+  "userId": 59796136,
+  "userLogin": "Smaug6739"
+ },
+ "6283": {
+  "close": "2021-08-23T14:23:19Z",
+  "create": "2021-08-23T03:15:29Z",
+  "labels": [
+   {
+    "description": "This PR has a target that contains no valid content for a request",
+    "name": "no content"
+   }
+  ],
+  "merge": null,
+  "sha": "08f9e8003d2622fad9f4ac2b76fe0560f773310c",
+  "userId": 7511789,
+  "userLogin": "danieldsf"
+ },
+ "6284": {
+  "close": "2021-08-23T14:24:32Z",
+  "create": "2021-08-23T09:51:11Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2021-08-23T14:24:32Z",
+  "sha": "50cecda6fe71e129eec895b7a84e15709e502126",
+  "userId": 47271684,
+  "userLogin": "MrWillCom"
+ },
+ "6285": {
+  "close": "2021-08-24T14:59:19Z",
+  "create": "2021-08-23T20:52:38Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "03307bad14a10d9b080dceaa6c6028f3001682a2",
+  "userId": 55751322,
+  "userLogin": "matias95"
+ },
+ "6286": {
+  "close": "2021-08-24T00:40:25Z",
+  "create": "2021-08-24T00:39:40Z",
+  "labels": [
+  ],
+  "merge": null,
+  "sha": "4905e072bb94a085fd7216cc34dad2c203a95dc0",
+  "userId": 7511789,
+  "userLogin": "danieldsf"
+ },
+ "6287": {
+  "close": "2021-08-24T15:01:06Z",
+  "create": "2021-08-24T03:32:38Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2021-08-24T15:01:06Z",
+  "sha": "d905a5e027f4b2d84549c46edb7d5d6f18b8961c",
+  "userId": 37479458,
+  "userLogin": "xueelf"
+ },
+ "6288": {
+  "close": "2021-08-24T15:01:35Z",
+  "create": "2021-08-24T13:27:56Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2021-08-24T15:01:35Z",
+  "sha": "68b24c47c957634160cb8aa7003ef8caf2a08a99",
+  "userId": 2622842,
+  "userLogin": "schaechinger"
+ },
+ "6289": {
+  "close": "2021-08-25T13:16:15Z",
+  "create": "2021-08-24T15:42:32Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2021-08-25T13:16:15Z",
+  "sha": "da5a374353d8cc62466e78c78e5e12a24c5941a4",
+  "userId": 16597292,
+  "userLogin": "AnujSharma141"
+ },
+ "6290": {
+  "close": "2021-08-25T13:16:36Z",
+  "create": "2021-08-24T19:45:55Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2021-08-25T13:16:36Z",
+  "sha": "f0dbb4e1048f97f3e0d87b5a721f6bd0ffdef3a6",
+  "userId": 67432156,
+  "userLogin": "demirdegerli"
+ },
+ "6291": {
+  "close": "2021-08-24T20:02:13Z",
+  "create": "2021-08-24T19:56:46Z",
+  "labels": [
+  ],
+  "merge": null,
+  "sha": "a80c3ea93c1f5f10f48b8889a424cfebe0f997b7",
+  "userId": 30364506,
+  "userLogin": "503609719"
+ },
+ "6292": {
+  "close": "2021-08-24T21:36:55Z",
+  "create": "2021-08-24T20:03:15Z",
+  "labels": [
+   {
+    "description": "",
+    "name": "invalid"
+   }
+  ],
+  "merge": null,
+  "sha": "4618e56dfb904d7893f6220eb48b539aef142681",
+  "userId": 30364506,
+  "userLogin": "503609719"
+ },
+ "6293": {
+  "close": "2021-08-25T13:17:31Z",
+  "create": "2021-08-24T21:19:22Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding making a change to an existing subdomain",
+    "name": "change"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2021-08-25T13:17:31Z",
+  "sha": "8e0c2940089bc7c281ab6a8a4f32d20f51d33166",
+  "userId": 3274850,
+  "userLogin": "geekdada"
+ },
+ "6294": {
+  "close": "2021-08-25T13:17:41Z",
+  "create": "2021-08-24T21:36:33Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "4e1b2277845c96bcd72b5a9e9040f068061435a5",
+  "userId": 30364506,
+  "userLogin": "503609719"
+ },
+ "6295": {
+  "close": "2021-08-25T13:17:45Z",
+  "create": "2021-08-25T03:55:11Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "2e5e595bac33de4e9304e5a82a5434705ef9dfa0",
+  "userId": 50426680,
+  "userLogin": "Adogamm"
+ },
+ "6296": {
+  "close": "2021-08-25T13:18:44Z",
+  "create": "2021-08-25T09:05:11Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2021-08-25T13:18:44Z",
+  "sha": "d7e7ad994d02428ca354ab20219edf5c03836ba7",
+  "userId": 32879598,
+  "userLogin": "ranjithrd"
+ },
+ "6297": {
+  "close": "2021-08-26T15:04:42Z",
+  "create": "2021-08-25T15:37:12Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub organisation",
+    "name": "organisation"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2021-08-26T15:04:42Z",
+  "sha": "a2808e580fea1a376d2e6d42c5e8d65382d9e38a",
+  "userId": 35580099,
+  "userLogin": "4shadowed"
+ },
+ "6298": {
+  "close": "2021-08-26T13:31:07Z",
+  "create": "2021-08-25T19:32:16Z",
+  "labels": [
+   {
+    "description": "This PR has a target that contains no valid content for a request",
+    "name": "no content"
+   }
+  ],
+  "merge": null,
+  "sha": "1c8d21aab389e2f9341582cc21ea21298d0fc297",
+  "userId": 67926726,
+  "userLogin": "san4ern"
+ },
+ "6299": {
+  "close": "2021-08-26T15:04:16Z",
+  "create": "2021-08-25T21:25:56Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "9acd9af3fc9ea9d3755e85becd8b9fab10f9dd9e",
+  "userId": 47921153,
+  "userLogin": "MAURICIOQR94"
+ }
+}

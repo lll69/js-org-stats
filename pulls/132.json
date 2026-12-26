@@ -1,0 +1,1000 @@
+{
+ "13200": {
+  "close": "2026-12-16T17:57:40Z",
+  "create": "2026-12-16T16:13:20Z",
+  "labels": [
+  ],
+  "merge": null,
+  "sha": "17c3a19b02a05d4144ef892caaae3d84ae933190",
+  "userId": 114808237,
+  "userLogin": "ans0ul142"
+ },
+ "13201": {
+  "close": "2026-12-16T19:42:38Z",
+  "create": "2026-12-16T18:15:44Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "df5c79bf160acf1bfbf15667e5f4b627293cce35",
+  "userId": 114808237,
+  "userLogin": "ans0ul142"
+ },
+ "13202": {
+  "close": "2026-12-16T19:42:03Z",
+  "create": "2026-12-16T19:41:08Z",
+  "labels": [
+  ],
+  "merge": "2026-12-16T19:42:03Z",
+  "sha": "29bd82407e3287e009891f10c197a757ba2e1600",
+  "userId": 2046274,
+  "userLogin": "indus"
+ },
+ "13203": {
+  "close": "2026-12-19T10:55:19Z",
+  "create": "2026-12-17T04:45:39Z",
+  "labels": [
+   {
+    "description": "This PR does not have all the requested information in the PR description",
+    "name": "missing information"
+   }
+  ],
+  "merge": null,
+  "sha": "f24f21df8d0203c2634d802913fc4b1ae6828f48",
+  "userId": 345593464,
+  "userLogin": "dedesm0301-yay"
+ },
+ "13204": {
+  "close": "2026-12-17T07:33:55Z",
+  "create": "2026-12-17T06:24:53Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub organisation",
+    "name": "organisation"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2026-12-17T07:33:55Z",
+  "sha": "8567d14e8f8176ff90cceb47d902233f1099993f",
+  "userId": 369380819,
+  "userLogin": "rob-unirateapi"
+ },
+ "13205": {
+  "close": "2026-12-17T18:04:13Z",
+  "create": "2026-12-17T14:41:22Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "cc37fc70c101afbf7b0acdc579502e06cb56212a",
+  "userId": 369544650,
+  "userLogin": "domxdev0"
+ },
+ "13206": {
+  "close": "2026-12-17T18:05:49Z",
+  "create": "2026-12-17T15:15:48Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub organisation",
+    "name": "organisation"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2026-12-17T18:05:49Z",
+  "sha": "c786638dcd5520b29642a692ac236ab5012bf07e",
+  "userId": 25279643,
+  "userLogin": "mmdjiji"
+ },
+ "13207": {
+  "close": "2026-12-18T09:53:20Z",
+  "create": "2026-12-17T23:18:43Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "de2894dd29578975eeb6188cf672c877bab0c2be",
+  "userId": 31365575,
+  "userLogin": "shaonkabir8"
+ },
+ "13208": {
+  "close": "2026-12-20T10:59:30Z",
+  "create": "2026-12-18T12:15:58Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2026-12-20T10:59:30Z",
+  "sha": "c49382c6cdf3f7bc44a1aff2e34fc89ba45550f3",
+  "userId": 2266146,
+  "userLogin": "pnutmath"
+ },
+ "13209": {
+  "close": "2026-12-19T10:59:50Z",
+  "create": "2026-12-18T13:53:24Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "9990a799e3135b075199b679932cd41c2388df95",
+  "userId": 338112374,
+  "userLogin": "unitypeoff"
+ },
+ "13210": {
+  "close": "2026-12-19T11:00:45Z",
+  "create": "2026-12-18T14:21:05Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "0a37cce6c2d91b3df366f600a52d4a831007ffa6",
+  "userId": 153814945,
+  "userLogin": "hvjkhwjbsib"
+ },
+ "13211": {
+  "close": "2026-12-19T11:01:18Z",
+  "create": "2026-12-18T15:55:32Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "319762ff218513022dec0d4c42b439264e652fb2",
+  "userId": 363217437,
+  "userLogin": "Gufo-Rally"
+ },
+ "13212": {
+  "close": "2026-12-19T11:02:45Z",
+  "create": "2026-12-18T17:45:09Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "3e48ac0c1b5bdb0270429cce158005c99ba92521",
+  "userId": 250312252,
+  "userLogin": "AoIA-Amoeba"
+ },
+ "13213": {
+  "close": "2026-12-20T14:33:39Z",
+  "create": "2026-12-18T18:28:21Z",
+  "labels": [
+   {
+    "description": "This PR has a target that contains no valid content for a request",
+    "name": "no content"
+   },
+   {
+    "description": "This PR is waiting for a response to move forward",
+    "name": "awaiting response"
+   }
+  ],
+  "merge": null,
+  "sha": "143ffc75ad12eacb1a43096c620f3b3e66984481",
+  "userId": 20033246,
+  "userLogin": "munrocket"
+ },
+ "13214": {
+  "close": "2026-12-19T11:10:51Z",
+  "create": "2026-12-18T21:46:15Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub organisation",
+    "name": "organisation"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2026-12-19T11:10:51Z",
+  "sha": "351314df9ff206239a7d0a2ad0c5664bf672161d",
+  "userId": 100430955,
+  "userLogin": "RonaldZav"
+ },
+ "13215": {
+  "close": "2026-12-19T11:54:57Z",
+  "create": "2026-12-19T11:00:16Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2026-12-19T11:54:57Z",
+  "sha": "a2a65065109f4882b609294f2676e0d150fc5208",
+  "userId": 254105963,
+  "userLogin": "zhushiSHR"
+ },
+ "13216": {
+  "close": "2026-12-19T11:55:33Z",
+  "create": "2026-12-19T11:46:05Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   },
+   {
+    "description": "This PR does not have all the requested information in the PR description",
+    "name": "missing information"
+   }
+  ],
+  "merge": null,
+  "sha": "ad04c9878a7faaf4c256ca73d0d578adb6b2af15",
+  "userId": 213054230,
+  "userLogin": "mingming17265210322"
+ },
+ "13217": {
+  "close": "2026-12-19T11:56:29Z",
+  "create": "2026-12-19T11:46:10Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "0eb35be62ce42f6160d2c0293613d4defd85a356",
+  "userId": 38971621,
+  "userLogin": "rohin079"
+ },
+ "13218": {
+  "close": "2026-12-19T11:57:03Z",
+  "create": "2026-12-19T11:46:17Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "62fe1d4b05029bffb7bd289a8e8ed4845802b9bd",
+  "userId": 368621383,
+  "userLogin": "mohaimin-hamim"
+ },
+ "13219": {
+  "close": "2026-12-20T11:05:44Z",
+  "create": "2026-12-19T14:14:36Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub organisation",
+    "name": "organisation"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2026-12-20T11:05:44Z",
+  "sha": "66c4b8d3c7476e50fc0d296ccee1022f4472e238",
+  "userId": 280538653,
+  "userLogin": "neo-zero23"
+ },
+ "13220": {
+  "close": "2026-12-20T11:07:00Z",
+  "create": "2026-12-20T01:00:19Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2026-12-20T11:07:00Z",
+  "sha": "786c910ff13db291b51885ac98550152417a654d",
+  "userId": 87870017,
+  "userLogin": "MZRCode"
+ },
+ "13221": {
+  "close": "2026-12-20T11:06:41Z",
+  "create": "2026-12-20T07:53:06Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "ea43e890037a61cba01538e309be9a26fab42769",
+  "userId": 114808237,
+  "userLogin": "ans0ul142"
+ },
+ "13222": {
+  "close": "2026-12-22T13:12:21Z",
+  "create": "2026-12-20T11:13:56Z",
+  "labels": [
+   {
+    "description": "This PR does not have all the requested information in the PR description",
+    "name": "missing information"
+   }
+  ],
+  "merge": null,
+  "sha": "66df9e142b096bd8607ea330e9ed7f495c971c23",
+  "userId": 363825638,
+  "userLogin": "nasstudiooo"
+ },
+ "13223": {
+  "close": "2026-12-20T17:06:25Z",
+  "create": "2026-12-20T11:31:46Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "ca8a682f3d800c8127564cb47ba8fbb4f84e1841",
+  "userId": 367807552,
+  "userLogin": "itdev2027"
+ },
+ "13225": {
+  "close": "2026-12-20T19:14:02Z",
+  "create": "2026-12-20T12:30:39Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2026-12-20T19:14:02Z",
+  "sha": "7897407a4f288c60e9582715f46f32ed7ab6ff91",
+  "userId": 100193061,
+  "userLogin": "gaminghackintosh"
+ },
+ "13226": {
+  "close": "2026-12-20T17:08:46Z",
+  "create": "2026-12-20T16:45:22Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "ff7dd7af62da5386de2ea846ba2f409083d6f67c",
+  "userId": 25245035,
+  "userLogin": "inoxllor"
+ },
+ "13227": {
+  "close": "2026-12-20T19:14:43Z",
+  "create": "2026-12-20T18:32:35Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   },
+   {
+    "description": "This PR does not have all the requested information in the PR description",
+    "name": "missing information"
+   }
+  ],
+  "merge": null,
+  "sha": "068265b1a1c1b1aa61069ca74e0b9849d432e92b",
+  "userId": 359540492,
+  "userLogin": "msmvibe"
+ },
+ "13228": {
+  "close": "2026-12-21T12:04:47Z",
+  "create": "2026-12-21T09:07:23Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "559d76674b8b69f3b8921be3c1333bf319b2b4d1",
+  "userId": 170235321,
+  "userLogin": "Itachii0707"
+ },
+ "13229": {
+  "close": "2026-12-21T21:28:03Z",
+  "create": "2026-12-21T13:45:44Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "071c68611b3651fba721f96adabf1dbd6dace533",
+  "userId": 33220857,
+  "userLogin": "mcnagynorbi"
+ },
+ "13230": {
+  "close": "2026-12-24T12:23:55Z",
+  "create": "2026-12-21T18:02:55Z",
+  "labels": [
+   {
+    "description": "",
+    "name": "invalid"
+   },
+   {
+    "description": "This PR does not have all the requested information in the PR description",
+    "name": "missing information"
+   }
+  ],
+  "merge": null,
+  "sha": "ccd9a61fb1090eac9288094fe510ea1b06679c7e",
+  "userId": 371971950,
+  "userLogin": "theevbackup-del"
+ },
+ "13231": {
+  "close": "2026-12-22T13:19:33Z",
+  "create": "2026-12-21T20:06:29Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2026-12-22T13:19:33Z",
+  "sha": "e53925074034f5bb18999967981e9351174bdf50",
+  "userId": 107475108,
+  "userLogin": "XenchinRyu7"
+ },
+ "13232": {
+  "close": "2026-12-22T13:22:06Z",
+  "create": "2026-12-21T23:24:50Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2026-12-22T13:22:06Z",
+  "sha": "d729eb306b7399442243ddd9572f30027497004d",
+  "userId": 16355670,
+  "userLogin": "brotochola"
+ },
+ "13233": {
+  "close": "2026-12-23T09:58:20Z",
+  "create": "2026-12-21T23:44:25Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2026-12-23T09:58:20Z",
+  "sha": "a569ee49cd7b2e352684042e4c234cf716354d87",
+  "userId": 67121014,
+  "userLogin": "sujalgoel"
+ },
+ "13234": {
+  "close": "2026-12-22T01:08:04Z",
+  "create": "2026-12-22T00:59:01Z",
+  "labels": [
+  ],
+  "merge": null,
+  "sha": "121cee39acfb14b3c8e24d172ee7f02db007b218",
+  "userId": 218670837,
+  "userLogin": "TajveerGill"
+ },
+ "13235": {
+  "close": "2026-12-22T13:33:08Z",
+  "create": "2026-12-22T01:08:45Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "eb78e393778168b6e6ae08a09b00500e3699748e",
+  "userId": 218670837,
+  "userLogin": "TajveerGill"
+ },
+ "13236": {
+  "close": "2026-12-22T13:33:39Z",
+  "create": "2026-12-22T07:21:09Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "799e84c0103a7292ec1800bcdcff504e66e2dfd1",
+  "userId": 43660165,
+  "userLogin": "jvxuan"
+ },
+ "13237": {
+  "close": "2026-12-24T12:24:15Z",
+  "create": "2026-12-22T10:48:18Z",
+  "labels": [
+   {
+    "description": "This PR does not have all the requested information in the PR description",
+    "name": "missing information"
+   }
+  ],
+  "merge": null,
+  "sha": "77e14809a02b6114db6a123cee21942a74dd175f",
+  "userId": 288620274,
+  "userLogin": "dorobird"
+ },
+ "13238": {
+  "close": "2026-12-22T13:41:27Z",
+  "create": "2026-12-22T11:54:19Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "f1922098e2bf18eb024700953186ff3612cce630",
+  "userId": 372137163,
+  "userLogin": "pwphysicswallah670-create"
+ },
+ "13239": {
+  "close": "2026-12-22T13:24:53Z",
+  "create": "2026-12-22T13:23:43Z",
+  "labels": [
+  ],
+  "merge": "2026-12-22T13:24:53Z",
+  "sha": "d793b1eef344f8301b85655770f8c67ea8f81682",
+  "userId": 2046274,
+  "userLogin": "indus"
+ },
+ "13240": {
+  "close": "2026-12-23T09:56:56Z",
+  "create": "2026-12-22T16:50:55Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "bc64ec36be64d11a2449a6f44f5129665dc1a474",
+  "userId": 272907466,
+  "userLogin": "kagehizliol"
+ },
+ "13241": {
+  "close": "2026-12-24T22:01:02Z",
+  "create": "2026-12-22T20:00:39Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2026-12-24T22:01:01Z",
+  "sha": "e342b36141a010b5e8ec01d4d3d66d28ce96ed87",
+  "userId": 41215395,
+  "userLogin": "ItzMatt019"
+ },
+ "13242": {
+  "close": "2026-12-23T09:56:57Z",
+  "create": "2026-12-22T20:34:46Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "f8d67431e0df6353ab4fc339ad5109f787d8dc71",
+  "userId": 371418758,
+  "userLogin": "nameless20820-cpu"
+ },
+ "13243": {
+  "close": null,
+  "create": "2026-12-23T02:52:57Z",
+  "labels": [
+   {
+    "description": "This PR is waiting for a response to move forward",
+    "name": "awaiting response"
+   }
+  ],
+  "merge": null,
+  "sha": "ca1489a26783522167b80e661a662c6f49efe612",
+  "userId": 112800647,
+  "userLogin": "fitzthomas18"
+ },
+ "13244": {
+  "close": "2026-12-23T10:04:00Z",
+  "create": "2026-12-23T05:57:47Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "6092df8313f412654d8ba9502f4f628fce75d7eb",
+  "userId": 28885066,
+  "userLogin": "alharo"
+ },
+ "13245": {
+  "close": "2026-12-23T09:07:02Z",
+  "create": "2026-12-23T06:52:18Z",
+  "labels": [
+  ],
+  "merge": null,
+  "sha": "3fd72a7ff891a5f2e745eb58fe2aa47199994d5f",
+  "userId": 107285389,
+  "userLogin": "HarkSpace"
+ },
+ "13246": {
+  "close": "2026-12-23T10:04:46Z",
+  "create": "2026-12-23T07:44:21Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "b9e8882ab9ecab493646cdd0da9bf30af0aed0cf",
+  "userId": 10137,
+  "userLogin": "ghost"
+ },
+ "13247": {
+  "close": "2026-12-23T10:07:38Z",
+  "create": "2026-12-23T08:32:15Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "1858abd28b4e45642aab4622880403d4868a4e74",
+  "userId": 339498535,
+  "userLogin": "moradgamer803-byte"
+ },
+ "13248": {
+  "close": "2026-12-24T12:23:20Z",
+  "create": "2026-12-23T13:13:40Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub organisation",
+    "name": "organisation"
+   }
+  ],
+  "merge": "2026-12-24T12:23:20Z",
+  "sha": "84851888eba893cf24e5c8975dca2e5a674a3f8a",
+  "userId": 541875,
+  "userLogin": "vinodpahuja"
+ },
+ "13249": {
+  "close": "2026-12-24T12:22:20Z",
+  "create": "2026-12-23T16:49:52Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "ef3f824520cf0a613ba2c9c7d289ca08b01adc78",
+  "userId": 339498535,
+  "userLogin": "moradgamer803-byte"
+ },
+ "13250": {
+  "close": "2026-12-23T21:34:17Z",
+  "create": "2026-12-23T20:10:50Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "08dce9eb996c53f39dc6ba1f7e29461d466f9734",
+  "userId": 103559474,
+  "userLogin": "NaderDweik"
+ },
+ "13251": {
+  "close": "2026-12-24T04:57:50Z",
+  "create": "2026-12-24T03:23:13Z",
+  "labels": [
+  ],
+  "merge": null,
+  "sha": "f976d42e5a06f9ed7a94d139e9fe5d761b312e93",
+  "userId": 198256607,
+  "userLogin": "Joeking-hub66"
+ },
+ "13252": {
+  "close": "2026-12-24T12:27:09Z",
+  "create": "2026-12-24T06:21:21Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "ce2d04c0bdad7bbeefbf942c4fca9599ef12ea72",
+  "userId": 120471471,
+  "userLogin": "coolcoder2211"
+ },
+ "13253": {
+  "close": "2026-12-24T16:06:02Z",
+  "create": "2026-12-24T06:31:44Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2026-12-24T16:06:02Z",
+  "sha": "767cb0586fcb8faf63a733c59701e0ef8d239a3e",
+  "userId": 74004117,
+  "userLogin": "aman-mohammed-max"
+ },
+ "13254": {
+  "close": "2026-12-24T12:30:41Z",
+  "create": "2026-12-24T08:13:52Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2026-12-24T12:30:41Z",
+  "sha": "de3f8b10e92f1f86cc69d1ea478c62a72eeca765",
+  "userId": 48777181,
+  "userLogin": "Kimchiun"
+ },
+ "13255": {
+  "close": "2026-12-24T12:31:18Z",
+  "create": "2026-12-24T10:27:39Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   },
+   {
+    "description": "This PR does not have all the requested information in the PR description",
+    "name": "missing information"
+   }
+  ],
+  "merge": null,
+  "sha": "244e03a65476eacd675ba7391d2997eb549a2074",
+  "userId": 10137,
+  "userLogin": "ghost"
+ },
+ "13256": {
+  "close": "2026-12-24T12:32:56Z",
+  "create": "2026-12-24T12:23:52Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub organisation",
+    "name": "organisation"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2026-12-24T12:32:56Z",
+  "sha": "b434e49cc588d29d4a82153953e230f54becea57",
+  "userId": 54813298,
+  "userLogin": "2c44f12fa8dc22cf"
+ },
+ "13257": {
+  "close": "2026-12-24T16:08:03Z",
+  "create": "2026-12-24T15:23:53Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding removing an existing subdomain",
+    "name": "remove"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2026-12-24T16:08:03Z",
+  "sha": "0f961a70d219ca7b5b7f2eb77b5a5c965614814f",
+  "userId": 64346279,
+  "userLogin": "kiron0"
+ },
+ "13258": {
+  "close": "2026-12-24T22:03:10Z",
+  "create": "2026-12-24T16:14:01Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding removing an existing subdomain",
+    "name": "remove"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2026-12-24T22:03:10Z",
+  "sha": "f87891527c85fb40f32af9e0a310dc05f6f62fda",
+  "userId": 64346279,
+  "userLogin": "kiron0"
+ },
+ "13259": {
+  "close": "2026-12-24T22:02:54Z",
+  "create": "2026-12-24T17:45:21Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "70fa793b8d953d6ee466415ee4eeccf3b0fafd72",
+  "userId": 372528573,
+  "userLogin": "natanwadimor-stack"
+ },
+ "13260": {
+  "close": "2026-12-25T09:10:12Z",
+  "create": "2026-12-25T03:08:08Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding removing an existing subdomain",
+    "name": "remove"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2026-12-25T09:10:12Z",
+  "sha": "9b5369d2dac05cd9614272464bc4e383f36ae3d9",
+  "userId": 64346279,
+  "userLogin": "kiron0"
+ },
+ "13261": {
+  "close": null,
+  "create": "2026-12-25T14:48:03Z",
+  "labels": [
+  ],
+  "merge": null,
+  "sha": "5b9ee0ddc19e3c78d7a38efeb0a9b452f8bea845",
+  "userId": 271233168,
+  "userLogin": "akiciemir"
+ },
+ "13262": {
+  "close": "2026-12-26T05:22:10Z",
+  "create": "2026-12-26T03:43:14Z",
+  "labels": [
+  ],
+  "merge": null,
+  "sha": "8723cf227acf72724f2d5f3c3f472fa9be956331",
+  "userId": 331672672,
+  "userLogin": "zyh6653018"
+ },
+ "13263": {
+  "close": null,
+  "create": "2026-12-26T09:48:57Z",
+  "labels": [
+  ],
+  "merge": null,
+  "sha": "a7dcf8a9874bbf1ae4ff41233b10655b5e701591",
+  "userId": 363303667,
+  "userLogin": "ramsesbardettech-jpg"
+ },
+ "13264": {
+  "close": null,
+  "create": "2026-12-26T11:02:54Z",
+  "labels": [
+  ],
+  "merge": null,
+  "sha": "620baf7510768975ac218c39e9ab54a21e7b81d1",
+  "userId": 373428011,
+  "userLogin": "AnaabShah8"
+ },
+ "13265": {
+  "close": null,
+  "create": "2026-12-26T11:20:29Z",
+  "labels": [
+  ],
+  "merge": null,
+  "sha": "1c1bdd3410d8a8b73d173309a2b93ae9ade5c268",
+  "userId": 63644029,
+  "userLogin": "Arsalan-Khan17"
+ }
+}
