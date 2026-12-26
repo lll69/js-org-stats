@@ -46,7 +46,9 @@ jobs:
       run: node svg.js
 
     - name: Copy history
-      run: npx tsx copyHistory.ts dist dist2
+      run: |
+        npx tsx copyHistory.ts dist dist2
+        npx tsx copyHistory.ts dist/pulls dist2/pulls
 
     - run: ls -alR > dist/ls-alR.txt
 
