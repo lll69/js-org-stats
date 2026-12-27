@@ -1,5 +1,5 @@
 {
- "^updateTime": 1798285566,
+ "^updateTime": 1798357444,
  "r": {
   "history": [
    {
@@ -197,6 +197,19 @@
    }
   ],
   "name": "radial"
+ },
+ "radiocarbon": {
+  "history": [
+   {
+    "comment": null,
+    "commit": "17dd99c579686302a9adfbe7b6f150ccfee00506",
+    "pull": 13265,
+    "server": "arsalan-khan17.github.io/radio-carbon",
+    "time": 1798318977,
+    "type": "cname"
+   }
+  ],
+  "name": "radiocarbon"
  },
  "rafaelbiten": {
   "history": [

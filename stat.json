@@ -1,5 +1,5 @@
 {
- "^updateTime": 1798285566,
+ "^updateTime": 1798357444,
  "algo-vizz.web.app": [
   "algoviz"
  ],
@@ -3439,7 +3439,9 @@
   "frame-portal",
   "unsent",
   "n8n",
-  "harmonia"
+  "harmonia",
+  "trkit",
+  "radiocarbon"
  ],
  "gitlab.io": [
   "cookiebox",
