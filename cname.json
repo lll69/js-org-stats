@@ -662,7 +662,7 @@
   ],
   "name": "9932"
  },
- "^updateTime": 1798357444,
+ "^updateTime": 1798447599,
  "a-western-story": {
   "history": [
    {
@@ -98340,6 +98340,19 @@
    }
   ],
   "name": "tsorm"
+ },
+ "tsrpc": {
+  "history": [
+   {
+    "comment": null,
+    "commit": "1e831583c2262ed80fa1d2ae2962b30a71539d1b",
+    "pull": 13275,
+    "server": "zhangguanghuicoder.github.io/tsrpc",
+    "time": 1798398419,
+    "type": "cname"
+   }
+  ],
+  "name": "tsrpc"
  },
  "tsubasa": {
   "history": [
