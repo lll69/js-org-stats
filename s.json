@@ -1,5 +1,4 @@
 {
- "^updateTime": 1798447599,
  "s3swa": {
   "history": [
    {
@@ -4327,6 +4326,14 @@
     "server": "sfxrescue.github.io/sights",
     "time": 1583164004,
     "type": "cname"
+   },
+   {
+    "comment": null,
+    "commit": "690cd2b32f8f3cbb8b816daeb3a3eb4811aca7cb",
+    "pull": 13243,
+    "server": null,
+    "time": 1798501856,
+    "type": "remove"
    }
   ],
   "name": "sights"

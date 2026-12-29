@@ -1,5 +1,4 @@
 {
- "^updateTime": 1798447599,
  "r": {
   "history": [
    {
@@ -7436,6 +7435,19 @@
    }
   ],
   "name": "runcode"
+ },
+ "runtimes": {
+  "history": [
+   {
+    "comment": null,
+    "commit": "fee354151f8117048a9ec74c7902d17451ef69a4",
+    "pull": 13267,
+    "server": "js-runtimes.github.io",
+    "time": 1798481276,
+    "type": "cname"
+   }
+  ],
+  "name": "runtimes"
  },
  "runtimex": {
   "history": [

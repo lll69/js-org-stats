@@ -1,5 +1,4 @@
 {
- "^updateTime": 1798447599,
  "n": {
   "history": [
    {
@@ -3515,6 +3514,19 @@
    }
   ],
   "name": "npm-card"
+ },
+ "npm-stats": {
+  "history": [
+   {
+    "comment": null,
+    "commit": "0271f29039694b0b9fd1e564493ba3c7142e385f",
+    "pull": 13289,
+    "server": "rohan-shridhar.github.io/npm-stats",
+    "time": 1798501725,
+    "type": "cname"
+   }
+  ],
+  "name": "npm-stats"
  },
  "npmdocs": {
   "history": [

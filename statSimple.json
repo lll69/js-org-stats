@@ -1,5 +1,4 @@
 {
- "^updateTime": 1798447599,
  "algo-vizz.web.app": 1,
  "alwaysdata.net": 3,
  "artalk-demo.qwqaq.com": 1,
@@ -17,7 +16,7 @@
  "get-js-org.dns.huangxin.org": 1,
  "gitbook.io": 26,
  "gitbooks.io": 2,
- "github.io": 3362,
+ "github.io": 3363,
  "gitlab.io": 5,
  "h3rald.srht.site": 1,
  "han-js.hanlu.im": 1,
@@ -28,7 +27,7 @@
  "netlify": 232,
  "olonjs.io": 1,
  "onrender.com": 2,
- "pages.dev": 44,
+ "pages.dev": 45,
  "pixiv.js.org.pages.dnsoe5.com": 1,
  "readthedocs.io": 1,
  "reticulum.statichost.page": 1,
@@ -39,6 +38,6 @@
  "stax.serv00.net": 1,
  "surge.sh": 7,
  "surrealorm.justwolf.dev": 1,
- "vercel": 235,
+ "vercel": 234,
  "vercel.cdn.fgx0.cn": 2
 }

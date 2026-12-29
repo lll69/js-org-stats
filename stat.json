@@ -1,5 +1,4 @@
 {
- "^updateTime": 1798447599,
  "algo-vizz.web.app": [
   "algoviz"
  ],
@@ -1618,7 +1617,6 @@
   "markdown-notepad",
   "resume",
   "lvp",
-  "sights",
   "cville",
   "justin-schroeder",
   "gnatale",
@@ -3442,7 +3440,9 @@
   "harmonia",
   "trkit",
   "radiocarbon",
-  "tsrpc"
+  "tsrpc",
+  "runtimes",
+  "npm-stats"
  ],
  "gitlab.io": [
   "cookiebox",
@@ -3783,6 +3783,7 @@
   "duto",
   "svelte-dnd",
   "nookdb",
+  "mdocui",
   "eno"
  ],
  "pixiv.js.org.pages.dnsoe5.com": [
@@ -4052,7 +4053,6 @@
   "thememenu",
   "strafe",
   "fontfine",
-  "mdocui",
   "ethereal-ui",
   "weed",
   "mimicproof",
