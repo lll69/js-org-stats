@@ -1144,6 +1144,19 @@
   ],
   "name": "zeroframe"
  },
+ "zeromd": {
+  "history": [
+   {
+    "comment": null,
+    "commit": "d073057e135dce7d7e1427c067fcefee819f90d8",
+    "pull": 13294,
+    "server": "shaonkabir8.github.io/zeromd",
+    "time": 1798555649,
+    "type": "cname"
+   }
+  ],
+  "name": "zeromd"
+ },
  "zeronote": {
   "history": [
    {

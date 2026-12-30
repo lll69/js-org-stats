@@ -2238,6 +2238,19 @@
   ],
   "name": "vue-land"
  },
+ "vue-layerx": {
+  "history": [
+   {
+    "comment": null,
+    "commit": "625e80bcc776c67dfa5e53781e9615c351eba58e",
+    "pull": 13281,
+    "server": "xuyimingwork.github.io/vue-layerx",
+    "time": 1798555434,
+    "type": "cname"
+   }
+  ],
+  "name": "vue-layerx"
+ },
  "vue-llm": {
   "history": [
    {

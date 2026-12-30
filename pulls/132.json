@@ -1144,7 +1144,7 @@
   "userLogin": "thenameisyashvijay"
  },
  "13273": {
-  "close": null,
+  "close": "2026-12-29T14:41:42Z",
   "create": "2026-12-27T09:56:56Z",
   "labels": [
    {
@@ -1158,14 +1158,10 @@
    {
     "description": "This PR has a target of a project on an organisation or user account",
     "name": "project"
-   },
-   {
-    "description": "This PR is waiting for the GitHub Pages target to set the custom domain",
-    "name": "awaiting custom domain"
    }
   ],
-  "merge": null,
-  "sha": "142f24c00371d41e127da3af0086d2b87f6381b5",
+  "merge": "2026-12-29T14:41:42Z",
+  "sha": "ea68b69bb233522811f4e93c48096ad988d11980",
   "userId": 95137948,
   "userLogin": "OshekharO"
  },
@@ -1276,7 +1272,7 @@
   "userLogin": "mrsmithcons-tech"
  },
  "13281": {
-  "close": null,
+  "close": "2026-12-29T14:43:55Z",
   "create": "2026-12-28T08:56:23Z",
   "labels": [
    {
@@ -1290,14 +1286,10 @@
    {
     "description": "This PR has a target of a project on an organisation or user account",
     "name": "project"
-   },
-   {
-    "description": "This PR is waiting for the GitHub Pages target to set the custom domain",
-    "name": "awaiting custom domain"
    }
   ],
-  "merge": null,
-  "sha": "b78a5eb927b444622d5e8461de144a8b894adac2",
+  "merge": "2026-12-29T14:43:55Z",
+  "sha": "625e80bcc776c67dfa5e53781e9615c351eba58e",
   "userId": 23758709,
   "userLogin": "xuyimingwork"
  },
@@ -1426,16 +1418,24 @@
   "create": "2026-12-28T20:16:39Z",
   "labels": [
    {
-    "description": "This PR is waiting for a response to move forward",
-    "name": "awaiting response"
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
    },
    {
-    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
-    "name": "unrelated / unqualified"
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   },
+   {
+    "description": "This PR is waiting for the GitHub Pages target to set the custom domain",
+    "name": "awaiting custom domain"
    }
   ],
   "merge": null,
-  "sha": "28e0e279dfb99cba69bf6f2e8f4c6b6008aa7b93",
+  "sha": "c4ed03dae518e7a6d1e449ae3c0adf46512a5e4a",
   "userId": 185034065,
   "userLogin": "siweimidu"
  },
@@ -1482,19 +1482,35 @@
   "userLogin": "lovesvape"
  },
  "13294": {
-  "close": null,
+  "close": "2026-12-29T14:47:30Z",
   "create": "2026-12-29T04:56:23Z",
   "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
   ],
-  "merge": null,
-  "sha": "4cc250942e8a86ec50fe03fab23eeaf5a082839e",
+  "merge": "2026-12-29T14:47:30Z",
+  "sha": "d073057e135dce7d7e1427c067fcefee819f90d8",
   "userId": 31365575,
   "userLogin": "shaonkabir8"
  },
  "13295": {
-  "close": null,
+  "close": "2026-12-29T14:48:53Z",
   "create": "2026-12-29T06:16:59Z",
   "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
   ],
   "merge": null,
   "sha": "a60c2b9bf0f19440c5ebec37ed8dc9979add7917",
@@ -1502,13 +1518,83 @@
   "userLogin": "jdjdhdh82727"
  },
  "13296": {
-  "close": null,
+  "close": "2026-12-29T14:52:15Z",
   "create": "2026-12-29T06:32:15Z",
   "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
   ],
   "merge": null,
   "sha": "9a3f77636e7d0d5d26d86746cbfc25673f22615f",
   "userId": 8286584,
   "userLogin": "diaozxin007"
+ },
+ "13297": {
+  "close": "2026-12-29T14:53:41Z",
+  "create": "2026-12-29T09:07:55Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   },
+   {
+    "description": "This PR/issue is regarding removing an existing subdomain",
+    "name": "remove"
+   }
+  ],
+  "merge": "2026-12-29T14:53:41Z",
+  "sha": "75b5254ea71d7e6718b6564442375d2788bc5522",
+  "userId": 210643143,
+  "userLogin": "theabmmohi"
+ },
+ "13298": {
+  "close": "2026-12-29T15:05:15Z",
+  "create": "2026-12-29T09:08:02Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2026-12-29T15:05:14Z",
+  "sha": "be2e61c7ff918911a163f1e2438adad4ce87e667",
+  "userId": 217198644,
+  "userLogin": "prathameshxd"
+ },
+ "13299": {
+  "close": null,
+  "create": "2026-12-29T09:50:40Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   },
+   {
+    "description": "This PR is waiting for the GitHub Pages target to set the custom domain",
+    "name": "awaiting custom domain"
+   }
+  ],
+  "merge": null,
+  "sha": "b622286d528f786671ff9a02e83c8caa640263dd",
+  "userId": 40654585,
+  "userLogin": "k0d13"
  }
 }

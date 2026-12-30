@@ -60680,6 +60680,19 @@
   ],
   "name": "motion.vueuse"
  },
+ "mottl": {
+  "history": [
+   {
+    "comment": null,
+    "commit": "be2e61c7ff918911a163f1e2438adad4ce87e667",
+    "pull": 13298,
+    "server": "prathameshxd.github.io/Mottl",
+    "time": 1798556714,
+    "type": "cname"
+   }
+  ],
+  "name": "mottl"
+ },
  "moviedex": {
   "history": [
    {
@@ -65183,6 +65196,19 @@
    }
   ],
   "name": "nougat"
+ },
+ "nova": {
+  "history": [
+   {
+    "comment": null,
+    "commit": "ea68b69bb233522811f4e93c48096ad988d11980",
+    "pull": 13273,
+    "server": "oshekharo.github.io/NovaJS",
+    "time": 1798555301,
+    "type": "cname"
+   }
+  ],
+  "name": "nova"
  },
  "novasheets": {
   "history": [
@@ -103094,6 +103120,19 @@
   ],
   "name": "vue-land"
  },
+ "vue-layerx": {
+  "history": [
+   {
+    "comment": null,
+    "commit": "625e80bcc776c67dfa5e53781e9615c351eba58e",
+    "pull": 13281,
+    "server": "xuyimingwork.github.io/vue-layerx",
+    "time": 1798555434,
+    "type": "cname"
+   }
+  ],
+  "name": "vue-layerx"
+ },
  "vue-llm": {
   "history": [
    {
@@ -107446,6 +107485,14 @@
     "server": "theabmmohi.github.io/yozora.docs",
     "time": 1791990871,
     "type": "cname"
+   },
+   {
+    "comment": null,
+    "commit": "75b5254ea71d7e6718b6564442375d2788bc5522",
+    "pull": 13297,
+    "server": null,
+    "time": 1798556020,
+    "type": "remove"
    }
   ],
   "name": "yozora"
@@ -108243,6 +108290,19 @@
    }
   ],
   "name": "zeroframe"
+ },
+ "zeromd": {
+  "history": [
+   {
+    "comment": null,
+    "commit": "d073057e135dce7d7e1427c067fcefee819f90d8",
+    "pull": 13294,
+    "server": "shaonkabir8.github.io/zeromd",
+    "time": 1798555649,
+    "type": "cname"
+   }
+  ],
+  "name": "zeromd"
  },
  "zeronote": {
   "history": [

@@ -6441,6 +6441,19 @@
   ],
   "name": "motion.vueuse"
  },
+ "mottl": {
+  "history": [
+   {
+    "comment": null,
+    "commit": "be2e61c7ff918911a163f1e2438adad4ce87e667",
+    "pull": 13298,
+    "server": "prathameshxd.github.io/Mottl",
+    "time": 1798556714,
+    "type": "cname"
+   }
+  ],
+  "name": "mottl"
+ },
  "moviedex": {
   "history": [
    {

@@ -3353,7 +3353,6 @@
   "cyclic-prev",
   "bblock",
   "koru",
-  "yozora",
   "momo",
   "guchho",
   "circlecode",
@@ -3442,7 +3441,11 @@
   "radiocarbon",
   "tsrpc",
   "runtimes",
-  "npm-stats"
+  "npm-stats",
+  "nova",
+  "vue-layerx",
+  "zeromd",
+  "mottl"
  ],
  "gitlab.io": [
   "cookiebox",

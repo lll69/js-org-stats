@@ -751,6 +751,14 @@
     "server": "theabmmohi.github.io/yozora.docs",
     "time": 1791990871,
     "type": "cname"
+   },
+   {
+    "comment": null,
+    "commit": "75b5254ea71d7e6718b6564442375d2788bc5522",
+    "pull": 13297,
+    "server": null,
+    "time": 1798556020,
+    "type": "remove"
    }
   ],
   "name": "yozora"
