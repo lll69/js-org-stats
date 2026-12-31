@@ -1,4 +1,4 @@
 # JS.ORG Stats
-- **Updated time:** 2026-12-30T08:29:18.017Z
-- **Total subdomains:** 5256
-- **Live subdomains:** 3988
+- **Updated time:** 2026-12-31T08:31:50.506Z
+- **Total subdomains:** 5260
+- **Live subdomains:** 3992

@@ -3445,7 +3445,10 @@
   "nova",
   "vue-layerx",
   "zeromd",
-  "mottl"
+  "mottl",
+  "pkgsteward",
+  "embra",
+  "full-saas"
  ],
  "gitlab.io": [
   "cookiebox",
@@ -4059,7 +4062,8 @@
   "ethereal-ui",
   "weed",
   "mimicproof",
-  "ferrovyn"
+  "ferrovyn",
+  "at"
  ],
  "vercel.cdn.fgx0.cn": [
   "minigfm",

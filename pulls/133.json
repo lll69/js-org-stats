@@ -46,7 +46,7 @@
   "userLogin": "AV248"
  },
  "13303": {
-  "close": null,
+  "close": "2026-12-30T15:39:39Z",
   "create": "2026-12-29T15:19:09Z",
   "labels": [
    {
@@ -60,7 +60,7 @@
   "userLogin": "AV248"
  },
  "13304": {
-  "close": null,
+  "close": "2026-12-30T15:43:07Z",
   "create": "2026-12-29T15:24:44Z",
   "labels": [
    {
@@ -76,8 +76,8 @@
     "name": "project"
    }
   ],
-  "merge": null,
-  "sha": "731fe58567aeb6592ef18aff2c18aa302c1a868b",
+  "merge": "2026-12-30T15:43:07Z",
+  "sha": "cb0b16921a7042dc4fb798e748aaeda306186e5d",
   "userId": 160005049,
   "userLogin": "LienThuan04"
  },
@@ -92,7 +92,7 @@
   "userLogin": "ofaavrit"
  },
  "13306": {
-  "close": null,
+  "close": "2026-12-30T15:39:40Z",
   "create": "2026-12-29T17:30:24Z",
   "labels": [
    {
@@ -106,7 +106,7 @@
   "userLogin": "1ONLYSHUBHUU"
  },
  "13307": {
-  "close": null,
+  "close": "2026-12-30T15:44:39Z",
   "create": "2026-12-29T18:03:21Z",
   "labels": [
    {
@@ -118,8 +118,8 @@
     "name": "organisation"
    }
   ],
-  "merge": null,
-  "sha": "f5f8dfb9390ccde8d7c170f65445f697c4020ace",
+  "merge": "2026-12-30T15:44:39Z",
+  "sha": "8c4d93fd67f8b0f54b14e66f14780646a857542b",
   "userId": 6882794,
   "userLogin": "crimx"
  },
@@ -127,16 +127,24 @@
   "close": null,
   "create": "2026-12-30T01:21:27Z",
   "labels": [
+   {
+    "description": "This PR is waiting for a response to move forward",
+    "name": "awaiting response"
+   }
   ],
   "merge": null,
-  "sha": "dce71241dab517ab07517af93ebf91a9aa9ec45b",
+  "sha": "b312c2154da2322447770a7788f5802fbff891fa",
   "userId": 258374651,
   "userLogin": "digiconid"
  },
  "13309": {
-  "close": null,
+  "close": "2026-12-30T15:39:41Z",
   "create": "2026-12-30T02:56:38Z",
   "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
   ],
   "merge": null,
   "sha": "9031ecae095eb6fa1484955ebf547c5eff3db2ea",
@@ -144,9 +152,13 @@
   "userLogin": "jacobsannon-vis"
  },
  "13310": {
-  "close": null,
+  "close": "2026-12-30T15:39:41Z",
   "create": "2026-12-30T06:15:36Z",
   "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
   ],
   "merge": null,
   "sha": "5c3d24ab9bfaf6489cd4bb778e879f2bedd6587e",
@@ -154,13 +166,163 @@
   "userLogin": "dassolomon04-art"
  },
  "13311": {
-  "close": null,
+  "close": "2026-12-30T15:45:44Z",
   "create": "2026-12-30T07:27:50Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
+  ],
+  "merge": "2026-12-30T15:45:44Z",
+  "sha": "1144e13c6f4dab1f84a84e30b3abb796326f81db",
+  "userId": 106112250,
+  "userLogin": "rostiq"
+ },
+ "13312": {
+  "close": "2026-12-30T15:39:42Z",
+  "create": "2026-12-30T10:30:46Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "a2a9765463780b8ba220a1a0da49b8d447c73a2a",
+  "userId": 340644827,
+  "userLogin": "weizhan122-eng"
+ },
+ "13313": {
+  "close": "2026-12-30T15:39:43Z",
+  "create": "2026-12-30T12:10:30Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "8fb648acb12edf6856113b0a664c34e5b98612d5",
+  "userId": 323655516,
+  "userLogin": "ofaavrit"
+ },
+ "13314": {
+  "close": null,
+  "create": "2026-12-30T12:18:00Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": null,
+  "sha": "49784e17945ce7ac65ad14dba0a4cce5ad9cd3a5",
+  "userId": 116285929,
+  "userLogin": "votax-dev"
+ },
+ "13315": {
+  "close": "2026-12-30T15:39:44Z",
+  "create": "2026-12-30T12:39:18Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
+  ],
+  "merge": null,
+  "sha": "7d408ca325c077b22f7c36175be9df727a3c5f36",
+  "userId": 364938912,
+  "userLogin": "zhangyuxuan201407-cmyk"
+ },
+ "13316": {
+  "close": null,
+  "create": "2026-12-30T17:19:52Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": null,
+  "sha": "5ffbed77b95590468675d08b9a8b2697847d1efa",
+  "userId": 110320132,
+  "userLogin": "vedgharat"
+ },
+ "13317": {
+  "close": null,
+  "create": "2026-12-31T02:08:51Z",
   "labels": [
   ],
   "merge": null,
-  "sha": "cbda59561761ca76b25b007767f156af261ad150",
-  "userId": 106112250,
-  "userLogin": "rostiq"
+  "sha": "1c1f2a70fe553eec0417617dd453ba21ebd5370a",
+  "userId": 160005049,
+  "userLogin": "LienThuan04"
+ },
+ "13318": {
+  "close": null,
+  "create": "2026-12-31T02:45:11Z",
+  "labels": [
+  ],
+  "merge": null,
+  "sha": "b39104c46497a30975db161ea3b49470fca8c687",
+  "userId": 187615922,
+  "userLogin": "Rohan-Shridhar"
+ },
+ "13319": {
+  "close": null,
+  "create": "2026-12-31T03:55:58Z",
+  "labels": [
+  ],
+  "merge": null,
+  "sha": "a287fe523beb24fb6e351fcdb5550f1150190ccd",
+  "userId": 5586629,
+  "userLogin": "matortheeternal"
+ },
+ "13320": {
+  "close": null,
+  "create": "2026-12-31T05:17:33Z",
+  "labels": [
+  ],
+  "merge": null,
+  "sha": "cdbf622c42d1a5624e2a82c9bfe1d6e0df095003",
+  "userId": 26426873,
+  "userLogin": "Moonofweisheng"
+ },
+ "13321": {
+  "close": null,
+  "create": "2026-12-31T06:24:50Z",
+  "labels": [
+  ],
+  "merge": null,
+  "sha": "c16751f0f791466b65c11dadc5fd196d0731cf03",
+  "userId": 79280865,
+  "userLogin": "ahmedBilal5"
+ },
+ "13322": {
+  "close": null,
+  "create": "2026-12-31T07:30:29Z",
+  "labels": [
+  ],
+  "merge": null,
+  "sha": "57f1d84f3a222bb3e0c3fdde292335b0bf7e41fc",
+  "userId": 89132343,
+  "userLogin": "sinan234"
  }
 }

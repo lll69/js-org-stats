@@ -1270,6 +1270,19 @@
   ],
   "name": "ember-electron"
  },
+ "embra": {
+  "history": [
+   {
+    "comment": null,
+    "commit": "8c4d93fd67f8b0f54b14e66f14780646a857542b",
+    "pull": 13307,
+    "server": "embrajs.github.io",
+    "time": 1798645478,
+    "type": "cname"
+   }
+  ],
+  "name": "embra"
+ },
  "eme": {
   "history": [
    {

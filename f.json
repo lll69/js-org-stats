@@ -3421,6 +3421,19 @@
   ],
   "name": "fugapedia"
  },
+ "full-saas": {
+  "history": [
+   {
+    "comment": null,
+    "commit": "1144e13c6f4dab1f84a84e30b3abb796326f81db",
+    "pull": 13311,
+    "server": "rostiq.github.io/full-saas",
+    "time": 1798645543,
+    "type": "cname"
+   }
+  ],
+  "name": "full-saas"
+ },
  "fullscreen": {
   "history": [
    {

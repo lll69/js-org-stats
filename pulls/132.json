@@ -69,20 +69,6 @@
   "userId": 369380819,
   "userLogin": "rob-unirateapi"
  },
- "13205": {
-  "close": "2026-12-17T18:04:13Z",
-  "create": "2026-12-17T14:41:22Z",
-  "labels": [
-   {
-    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
-    "name": "unrelated / unqualified"
-   }
-  ],
-  "merge": null,
-  "sha": "cc37fc70c101afbf7b0acdc579502e06cb56212a",
-  "userId": 369544650,
-  "userLogin": "domxdev0"
- },
  "13206": {
   "close": "2026-12-17T18:05:49Z",
   "create": "2026-12-17T15:15:48Z",
@@ -1435,7 +1421,7 @@
    }
   ],
   "merge": null,
-  "sha": "c4ed03dae518e7a6d1e449ae3c0adf46512a5e4a",
+  "sha": "66f810454ffc97dfe07cff3343597d15b52b13ce",
   "userId": 185034065,
   "userLogin": "siweimidu"
  },
@@ -1576,7 +1562,7 @@
   "userLogin": "prathameshxd"
  },
  "13299": {
-  "close": null,
+  "close": "2026-12-30T15:41:24Z",
   "create": "2026-12-29T09:50:40Z",
   "labels": [
    {
@@ -1586,14 +1572,10 @@
    {
     "description": "This PR has a target of a site that isn't GitHub Pages",
     "name": "external page"
-   },
-   {
-    "description": "This PR is waiting for the GitHub Pages target to set the custom domain",
-    "name": "awaiting custom domain"
    }
   ],
-  "merge": null,
-  "sha": "b622286d528f786671ff9a02e83c8caa640263dd",
+  "merge": "2026-12-30T15:41:24Z",
+  "sha": "bab2fdc77d6433c712608ca4f40c9ac114c7e563",
   "userId": 40654585,
   "userLogin": "k0d13"
  }
