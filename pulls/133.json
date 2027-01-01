@@ -124,7 +124,7 @@
   "userLogin": "crimx"
  },
  "13308": {
-  "close": null,
+  "close": "2026-12-31T23:16:39Z",
   "create": "2026-12-30T01:21:27Z",
   "labels": [
    {
@@ -216,7 +216,7 @@
   "userLogin": "ofaavrit"
  },
  "13314": {
-  "close": null,
+  "close": "2026-12-31T17:31:56Z",
   "create": "2026-12-30T12:18:00Z",
   "labels": [
    {
@@ -228,8 +228,8 @@
     "name": "external page"
    }
   ],
-  "merge": null,
-  "sha": "49784e17945ce7ac65ad14dba0a4cce5ad9cd3a5",
+  "merge": "2026-12-31T17:31:56Z",
+  "sha": "d9e0def0486b7b8c6f91a1664662a368df601464",
   "userId": 116285929,
   "userLogin": "votax-dev"
  },
@@ -248,7 +248,7 @@
   "userLogin": "zhangyuxuan201407-cmyk"
  },
  "13316": {
-  "close": null,
+  "close": "2026-12-31T17:46:47Z",
   "create": "2026-12-30T17:19:52Z",
   "labels": [
    {
@@ -260,28 +260,56 @@
     "name": "external page"
    }
   ],
-  "merge": null,
-  "sha": "5ffbed77b95590468675d08b9a8b2697847d1efa",
+  "merge": "2026-12-31T17:46:46Z",
+  "sha": "360e7e521eba028e92046f001d838c4a929a4665",
   "userId": 110320132,
   "userLogin": "vedgharat"
  },
  "13317": {
-  "close": null,
+  "close": "2026-12-31T17:36:32Z",
   "create": "2026-12-31T02:08:51Z",
   "labels": [
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   },
+   {
+    "description": "This PR/issue is regarding making a change to an existing subdomain",
+    "name": "change"
+   },
+   {
+    "description": "",
+    "name": "CF proxy"
+   }
   ],
-  "merge": null,
-  "sha": "1c1f2a70fe553eec0417617dd453ba21ebd5370a",
+  "merge": "2026-12-31T17:36:32Z",
+  "sha": "fce592e03c036e05f6feb03096367839789974a6",
   "userId": 160005049,
   "userLogin": "LienThuan04"
  },
  "13318": {
-  "close": null,
+  "close": "2026-12-31T17:43:28Z",
   "create": "2026-12-31T02:45:11Z",
   "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   }
   ],
-  "merge": null,
-  "sha": "b39104c46497a30975db161ea3b49470fca8c687",
+  "merge": "2026-12-31T17:43:28Z",
+  "sha": "74c6bc0131483acf8dab7ed77dc10c88256f3730",
   "userId": 187615922,
   "userLogin": "Rohan-Shridhar"
  },
@@ -289,9 +317,25 @@
   "close": null,
   "create": "2026-12-31T03:55:58Z",
   "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub organisation",
+    "name": "organisation"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   },
+   {
+    "description": "This PR is waiting for the GitHub Pages target to set the custom domain",
+    "name": "awaiting custom domain"
+   }
   ],
   "merge": null,
-  "sha": "a287fe523beb24fb6e351fcdb5550f1150190ccd",
+  "sha": "11b7deb907fa9935928ab5c1ac9c63d41869f726",
   "userId": 5586629,
   "userLogin": "matortheeternal"
  },
@@ -299,9 +343,21 @@
   "close": null,
   "create": "2026-12-31T05:17:33Z",
   "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   },
+   {
+    "description": "This PR is waiting for the GitHub Pages target to set the custom domain",
+    "name": "awaiting custom domain"
+   }
   ],
   "merge": null,
-  "sha": "cdbf622c42d1a5624e2a82c9bfe1d6e0df095003",
+  "sha": "6327124ac07d1b9420ce158009784644a18e8b2a",
   "userId": 26426873,
   "userLogin": "Moonofweisheng"
  },
@@ -309,20 +365,156 @@
   "close": null,
   "create": "2026-12-31T06:24:50Z",
   "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR/issue is regarding a target on a GitHub user account",
+    "name": "user"
+   },
+   {
+    "description": "This PR has a target of a project on an organisation or user account",
+    "name": "project"
+   },
+   {
+    "description": "This PR is waiting for the GitHub Pages target to set the custom domain",
+    "name": "awaiting custom domain"
+   }
   ],
   "merge": null,
-  "sha": "c16751f0f791466b65c11dadc5fd196d0731cf03",
+  "sha": "02efddfe644dfd353775b459f93ff2c8afcc9018",
   "userId": 79280865,
   "userLogin": "ahmedBilal5"
  },
  "13322": {
-  "close": null,
+  "close": "2026-12-31T17:49:15Z",
   "create": "2026-12-31T07:30:29Z",
   "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   }
   ],
   "merge": null,
   "sha": "57f1d84f3a222bb3e0c3fdde292335b0bf7e41fc",
   "userId": 89132343,
   "userLogin": "sinan234"
+ },
+ "13323": {
+  "close": "2026-12-31T17:51:42Z",
+  "create": "2026-12-31T08:49:36Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2026-12-31T17:51:42Z",
+  "sha": "d51a5c849d5386c83e82d5f7fbaea97642422481",
+  "userId": 64346279,
+  "userLogin": "kiron0"
+ },
+ "13324": {
+  "close": "2026-12-31T17:55:06Z",
+  "create": "2026-12-31T10:24:31Z",
+  "labels": [
+   {
+    "description": "This PR/issue is regarding adding a new subdomain",
+    "name": "add"
+   },
+   {
+    "description": "This PR has a target of a site that isn't GitHub Pages",
+    "name": "external page"
+   }
+  ],
+  "merge": "2026-12-31T17:55:06Z",
+  "sha": "dc364d7fd7871f18fe1d24af92c2a71b9c441bad",
+  "userId": 234900867,
+  "userLogin": "aarvsn"
+ },
+ "13325": {
+  "close": "2026-12-31T17:56:48Z",
+  "create": "2026-12-31T13:27:34Z",
+  "labels": [
+   {
+    "description": "the content of the page is unrelated to JS, is a personal blog or unqualified for another reason",
+    "name": "unrelated / unqualified"
+   },
+   {
+    "description": "This PR does not have all the requested information in the PR description",
+    "name": "missing information"
+   }
+  ],
+  "merge": null,
+  "sha": "cf14fbb0b1b810b9a904084a58e4a6d09857f492",
+  "userId": 372341675,
+  "userLogin": "Umarth5"
+ },
+ "13326": {
+  "close": "2026-12-31T17:57:59Z",
+  "create": "2026-12-31T14:55:54Z",
+  "labels": [
+   {
+    "description": "This PR has a target that contains no valid content for a request",
+    "name": "no content"
+   },
+   {
+    "description": "This PR has a subdomain request that does not align with the requester or target",
+    "name": "name mismatch"
+   },
+   {
+    "description": "This PR does not have all the requested information in the PR description",
+    "name": "missing information"
+   }
+  ],
+  "merge": null,
+  "sha": "1e1dfc8dad360358e87788e83c57e6cddf12f76c",
+  "userId": 375809746,
+  "userLogin": "Murpy1234"
+ },
+ "13327": {
+  "close": null,
+  "create": "2026-12-31T20:34:40Z",
+  "labels": [
+  ],
+  "merge": null,
+  "sha": "775225d3aae38be0d1294cb6d2e776fae44efab8",
+  "userId": 72681474,
+  "userLogin": "LakhindarPal"
+ },
+ "13328": {
+  "close": null,
+  "create": "2026-12-31T21:14:48Z",
+  "labels": [
+  ],
+  "merge": null,
+  "sha": "92a5facf2163a82724492c60523a5f20367e3a32",
+  "userId": 195565888,
+  "userLogin": "SelvarathinamG"
+ },
+ "13329": {
+  "close": null,
+  "create": "2026-12-31T22:08:21Z",
+  "labels": [
+  ],
+  "merge": null,
+  "sha": "fefc599abfa477559f73ebc2528ee31db83af4fc",
+  "userId": 93068214,
+  "userLogin": "rajat397"
+ },
+ "13330": {
+  "close": null,
+  "create": "2027-01-01T03:03:19Z",
+  "labels": [
+  ],
+  "merge": null,
+  "sha": "ab3bb3ba92307b38f677126cde2f7780ae657b23",
+  "userId": 86191922,
+  "userLogin": "vitonsky"
  }
 }

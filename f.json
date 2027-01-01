@@ -2111,6 +2111,19 @@
   ],
   "name": "fluxer"
  },
+ "fluxfx": {
+  "history": [
+   {
+    "comment": "// noCF",
+    "commit": "d9e0def0486b7b8c6f91a1664662a368df601464",
+    "pull": 13314,
+    "server": "cname.vercel-dns.com",
+    "time": 1798738315,
+    "type": "cname"
+   }
+  ],
+  "name": "fluxfx"
+ },
  "fluxoff": {
   "history": [
    {

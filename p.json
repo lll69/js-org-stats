@@ -3377,6 +3377,14 @@
     "server": "lienthuan04.github.io/PkgSteward-Landing-Page",
     "time": 1798645386,
     "type": "cname"
+   },
+   {
+    "comment": "// noCF",
+    "commit": "fce592e03c036e05f6feb03096367839789974a6",
+    "pull": 13317,
+    "server": "lienthuan04.github.io/PkgSteward-Landing-Page",
+    "time": 1798738591,
+    "type": "cname"
    }
   ],
   "name": "pkgsteward"
@@ -3841,6 +3849,19 @@
    }
   ],
   "name": "pnpm"
+ },
+ "pocket": {
+  "history": [
+   {
+    "comment": "// noCF",
+    "commit": "d51a5c849d5386c83e82d5f7fbaea97642422481",
+    "pull": 13323,
+    "server": "cname.vercel-dns.com",
+    "time": 1798739502,
+    "type": "cname"
+   }
+  ],
+  "name": "pocket"
  },
  "pocketessential": {
   "history": [

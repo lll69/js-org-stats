@@ -1498,6 +1498,19 @@
   ],
   "name": "order-ai"
  },
+ "ordinate": {
+  "history": [
+   {
+    "comment": null,
+    "commit": "360e7e521eba028e92046f001d838c4a929a4665",
+    "pull": 13316,
+    "server": "ordinate-playground.pages.dev",
+    "time": 1798739206,
+    "type": "cname"
+   }
+  ],
+  "name": "ordinate"
+ },
  "orga": {
   "history": [
    {

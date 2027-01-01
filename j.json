@@ -529,6 +529,19 @@
   ],
   "name": "jameshrx"
  },
+ "jango": {
+  "history": [
+   {
+    "comment": "// noCF",
+    "commit": "dc364d7fd7871f18fe1d24af92c2a71b9c441bad",
+    "pull": 13324,
+    "server": "cname.vercel-dns.com",
+    "time": 1798739705,
+    "type": "cname"
+   }
+  ],
+  "name": "jango"
+ },
  "jargon": {
   "history": [
    {

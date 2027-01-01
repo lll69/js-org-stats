@@ -3448,7 +3448,8 @@
   "mottl",
   "pkgsteward",
   "embra",
-  "full-saas"
+  "full-saas",
+  "envguard"
  ],
  "gitlab.io": [
   "cookiebox",
@@ -3790,7 +3791,8 @@
   "svelte-dnd",
   "nookdb",
   "mdocui",
-  "eno"
+  "eno",
+  "ordinate"
  ],
  "pixiv.js.org.pages.dnsoe5.com": [
   "pixiv"
@@ -4063,7 +4065,10 @@
   "weed",
   "mimicproof",
   "ferrovyn",
-  "at"
+  "at",
+  "fluxfx",
+  "pocket",
+  "jango"
  ],
  "vercel.cdn.fgx0.cn": [
   "minigfm",

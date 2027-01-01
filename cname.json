@@ -29322,6 +29322,19 @@
   ],
   "name": "eno"
  },
+ "envguard": {
+  "history": [
+   {
+    "comment": null,
+    "commit": "74c6bc0131483acf8dab7ed77dc10c88256f3730",
+    "pull": 13318,
+    "server": "rohan-shridhar.github.io/envguard",
+    "time": 1798739006,
+    "type": "cname"
+   }
+  ],
+  "name": "envguard"
+ },
  "envshh": {
   "history": [
    {
@@ -33425,6 +33438,19 @@
    }
   ],
   "name": "fluxer"
+ },
+ "fluxfx": {
+  "history": [
+   {
+    "comment": "// noCF",
+    "commit": "d9e0def0486b7b8c6f91a1664662a368df601464",
+    "pull": 13314,
+    "server": "cname.vercel-dns.com",
+    "time": 1798738315,
+    "type": "cname"
+   }
+  ],
+  "name": "fluxfx"
  },
  "fluxoff": {
   "history": [
@@ -45358,6 +45384,19 @@
    }
   ],
   "name": "jameshrx"
+ },
+ "jango": {
+  "history": [
+   {
+    "comment": "// noCF",
+    "commit": "dc364d7fd7871f18fe1d24af92c2a71b9c441bad",
+    "pull": 13324,
+    "server": "cname.vercel-dns.com",
+    "time": 1798739705,
+    "type": "cname"
+   }
+  ],
+  "name": "jango"
  },
  "jargon": {
   "history": [
@@ -67560,6 +67599,19 @@
   ],
   "name": "order-ai"
  },
+ "ordinate": {
+  "history": [
+   {
+    "comment": null,
+    "commit": "360e7e521eba028e92046f001d838c4a929a4665",
+    "pull": 13316,
+    "server": "ordinate-playground.pages.dev",
+    "time": 1798739206,
+    "type": "cname"
+   }
+  ],
+  "name": "ordinate"
+ },
  "orga": {
   "history": [
    {
@@ -71405,6 +71457,14 @@
     "server": "lienthuan04.github.io/PkgSteward-Landing-Page",
     "time": 1798645386,
     "type": "cname"
+   },
+   {
+    "comment": "// noCF",
+    "commit": "fce592e03c036e05f6feb03096367839789974a6",
+    "pull": 13317,
+    "server": "lienthuan04.github.io/PkgSteward-Landing-Page",
+    "time": 1798738591,
+    "type": "cname"
    }
   ],
   "name": "pkgsteward"
@@ -71869,6 +71929,19 @@
    }
   ],
   "name": "pnpm"
+ },
+ "pocket": {
+  "history": [
+   {
+    "comment": "// noCF",
+    "commit": "d51a5c849d5386c83e82d5f7fbaea97642422481",
+    "pull": 13323,
+    "server": "cname.vercel-dns.com",
+    "time": 1798739502,
+    "type": "cname"
+   }
+  ],
+  "name": "pocket"
  },
  "pocketessential": {
   "history": [
