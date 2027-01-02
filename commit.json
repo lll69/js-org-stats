@@ -3195,6 +3195,9 @@
  "1f6c1c78da8b5e604f8f726ab9a1a91983b072b9": [
   "zigzag"
  ],
+ "1f7b2639319cd10a6538e6a1ce7c8428cc0753d9": [
+  "capy-ui"
+ ],
  "1f87089831d75f3b70fff6d5f137e8410cd52c8c": [
   "nextkit-fetcher"
  ],
@@ -9490,6 +9493,9 @@
  ],
  "65f5ac21e210690115caa28f140b0b4d68cd0db5": [
   "henry"
+ ],
+ "65fabf814e9106c41926b6e4067836451b42c6c1": [
+  "lattice"
  ],
  "660d92dfe8d5ca7546c10d065646c1aeb2000287": [
   "freegpt"
@@ -20818,6 +20824,9 @@
  ],
  "e6dc34742e89dd8e1670e7a39b9466bdc9356868": [
   "ryaneldon"
+ ],
+ "e6deedb497287ace0b8c4e497a5ef66c77a6bad8": [
+  "semver-why"
  ],
  "e6e377c24b5dfa326d7833dd07a39196b1b7a935": [
   "moloko"

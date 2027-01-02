@@ -13519,6 +13519,19 @@
   ],
   "name": "capture-pro"
  },
+ "capy-ui": {
+  "history": [
+   {
+    "comment": null,
+    "commit": "1f7b2639319cd10a6538e6a1ce7c8428cc0753d9",
+    "pull": 13320,
+    "server": "capy-ui.pages.dev",
+    "time": 1798821884,
+    "type": "cname"
+   }
+  ],
+  "name": "capy-ui"
+ },
  "car": {
   "history": [
    {
@@ -50632,6 +50645,19 @@
   ],
   "name": "latte"
  },
+ "lattice": {
+  "history": [
+   {
+    "comment": null,
+    "commit": "65fabf814e9106c41926b6e4067836451b42c6c1",
+    "pull": 13319,
+    "server": "lattice-elements.github.io/lattice",
+    "time": 1798821805,
+    "type": "cname"
+   }
+  ],
+  "name": "lattice"
+ },
  "laubstein": {
   "history": [
    {
@@ -85336,6 +85362,19 @@
    }
   ],
   "name": "semo"
+ },
+ "semver-why": {
+  "history": [
+   {
+    "comment": null,
+    "commit": "e6deedb497287ace0b8c4e497a5ef66c77a6bad8",
+    "pull": 13290,
+    "server": "siweimidu.github.io/semver-why",
+    "time": 1798821755,
+    "type": "cname"
+   }
+  ],
+  "name": "semver-why"
  },
  "sendilkumarn": {
   "history": [

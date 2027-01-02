@@ -3449,7 +3449,9 @@
   "pkgsteward",
   "embra",
   "full-saas",
-  "envguard"
+  "envguard",
+  "semver-why",
+  "lattice"
  ],
  "gitlab.io": [
   "cookiebox",
@@ -3792,7 +3794,8 @@
   "nookdb",
   "mdocui",
   "eno",
-  "ordinate"
+  "ordinate",
+  "capy-ui"
  ],
  "pixiv.js.org.pages.dnsoe5.com": [
   "pixiv"

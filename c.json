@@ -944,6 +944,19 @@
   ],
   "name": "capture-pro"
  },
+ "capy-ui": {
+  "history": [
+   {
+    "comment": null,
+    "commit": "1f7b2639319cd10a6538e6a1ce7c8428cc0753d9",
+    "pull": 13320,
+    "server": "capy-ui.pages.dev",
+    "time": 1798821884,
+    "type": "cname"
+   }
+  ],
+  "name": "capy-ui"
+ },
  "car": {
   "history": [
    {

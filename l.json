@@ -398,6 +398,19 @@
   ],
   "name": "latte"
  },
+ "lattice": {
+  "history": [
+   {
+    "comment": null,
+    "commit": "65fabf814e9106c41926b6e4067836451b42c6c1",
+    "pull": 13319,
+    "server": "lattice-elements.github.io/lattice",
+    "time": 1798821805,
+    "type": "cname"
+   }
+  ],
+  "name": "lattice"
+ },
  "laubstein": {
   "history": [
    {

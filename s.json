@@ -2810,6 +2810,19 @@
   ],
   "name": "semo"
  },
+ "semver-why": {
+  "history": [
+   {
+    "comment": null,
+    "commit": "e6deedb497287ace0b8c4e497a5ef66c77a6bad8",
+    "pull": 13290,
+    "server": "siweimidu.github.io/semver-why",
+    "time": 1798821755,
+    "type": "cname"
+   }
+  ],
+  "name": "semver-why"
+ },
  "sendilkumarn": {
   "history": [
    {
