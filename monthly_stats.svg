@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<title>JS.ORG Monthly Stats</title>
+<rect width="1600" height="900" fill="white"/>
+<line x1="90" y1="762.28" x2="1510" y2="762.28" stroke="#b0b0b0" stroke-width="1"/>
+<text x="78" y="762.28" dy="0.35em" text-anchor="end" font-family="sans-serif" font-size="20">0</text>
+<line x1="90" y1="656.08" x2="1510" y2="656.08" stroke="#b0b0b0" stroke-width="1"/>
+<text x="78" y="656.08" dy="0.35em" text-anchor="end" font-family="sans-serif" font-size="20">50</text>
+<line x1="90" y1="549.88" x2="1510" y2="549.88" stroke="#b0b0b0" stroke-width="1"/>
+<text x="78" y="549.88" dy="0.35em" text-anchor="end" font-family="sans-serif" font-size="20">100</text>
+<line x1="90" y1="443.67" x2="1510" y2="443.67" stroke="#b0b0b0" stroke-width="1"/>
+<text x="78" y="443.67" dy="0.35em" text-anchor="end" font-family="sans-serif" font-size="20">150</text>
+<line x1="90" y1="337.47" x2="1510" y2="337.47" stroke="#b0b0b0" stroke-width="1"/>
+<text x="78" y="337.47" dy="0.35em" text-anchor="end" font-family="sans-serif" font-size="20">200</text>
+<line x1="90" y1="231.27" x2="1510" y2="231.27" stroke="#b0b0b0" stroke-width="1"/>
+<text x="78" y="231.27" dy="0.35em" text-anchor="end" font-family="sans-serif" font-size="20">250</text>
+<line x1="90" y1="125.07" x2="1510" y2="125.07" stroke="#b0b0b0" stroke-width="1"/>
+<text x="78" y="125.07" dy="0.35em" text-anchor="end" font-family="sans-serif" font-size="20">300</text>
+<line x1="90" y1="755.91" x2="1510" y2="755.91" stroke="#b0b0b0" stroke-width="1" stroke-dasharray="10,5"/>
+<text x="1522" y="755.91" dy="0.35em" text-anchor="start" font-family="sans-serif" font-size="20">0%</text>
+<line x1="90" y1="619.55" x2="1510" y2="619.55" stroke="#b0b0b0" stroke-width="1" stroke-dasharray="10,5"/>
+<text x="1522" y="619.55" dy="0.35em" text-anchor="start" font-family="sans-serif" font-size="20">20%</text>
+<line x1="90" y1="483.18" x2="1510" y2="483.18" stroke="#b0b0b0" stroke-width="1" stroke-dasharray="10,5"/>
+<text x="1522" y="483.18" dy="0.35em" text-anchor="start" font-family="sans-serif" font-size="20">40%</text>
+<line x1="90" y1="346.82" x2="1510" y2="346.82" stroke="#b0b0b0" stroke-width="1" stroke-dasharray="10,5"/>
+<text x="1522" y="346.82" dy="0.35em" text-anchor="start" font-family="sans-serif" font-size="20">60%</text>
+<line x1="90" y1="210.45" x2="1510" y2="210.45" stroke="#b0b0b0" stroke-width="1" stroke-dasharray="10,5"/>
+<text x="1522" y="210.45" dy="0.35em" text-anchor="start" font-family="sans-serif" font-size="20">80%</text>
+<line x1="90" y1="74.09" x2="1510" y2="74.09" stroke="#b0b0b0" stroke-width="1" stroke-dasharray="10,5"/>
+<text x="1522" y="74.09" dy="0.35em" text-anchor="start" font-family="sans-serif" font-size="20">100%</text>
+<line x1="90.00" y1="40" x2="90.00" y2="790" stroke="#b0b0b0" stroke-width="1"/>
+<text x="90.00" y="802" text-anchor="end" dominant-baseline="central" font-family="sans-serif" font-size="20" transform="rotate(-90 90.00 802)">2015-1</text>
+<line x1="146.31" y1="40" x2="146.31" y2="790" stroke="#b0b0b0" stroke-width="1"/>
+<text x="146.31" y="802" text-anchor="end" dominant-baseline="central" font-family="sans-serif" font-size="20" transform="rotate(-90 146.31 802)">2015-7</text>
+<line x1="203.56" y1="40" x2="203.56" y2="790" stroke="#b0b0b0" stroke-width="1"/>
+<text x="203.56" y="802" text-anchor="end" dominant-baseline="central" font-family="sans-serif" font-size="20" transform="rotate(-90 203.56 802)">2016-1</text>
+<line x1="260.19" y1="40" x2="260.19" y2="790" stroke="#b0b0b0" stroke-width="1"/>
+<text x="260.19" y="802" text-anchor="end" dominant-baseline="central" font-family="sans-serif" font-size="20" transform="rotate(-90 260.19 802)">2016-7</text>
+<line x1="317.44" y1="40" x2="317.44" y2="790" stroke="#b0b0b0" stroke-width="1"/>
+<text x="317.44" y="802" text-anchor="end" dominant-baseline="central" font-family="sans-serif" font-size="20" transform="rotate(-90 317.44 802)">2017-1</text>
+<line x1="373.75" y1="40" x2="373.75" y2="790" stroke="#b0b0b0" stroke-width="1"/>
+<text x="373.75" y="802" text-anchor="end" dominant-baseline="central" font-family="sans-serif" font-size="20" transform="rotate(-90 373.75 802)">2017-7</text>
+<line x1="431.00" y1="40" x2="431.00" y2="790" stroke="#b0b0b0" stroke-width="1"/>
+<text x="431.00" y="802" text-anchor="end" dominant-baseline="central" font-family="sans-serif" font-size="20" transform="rotate(-90 431.00 802)">2018-1</text>
+<line x1="487.31" y1="40" x2="487.31" y2="790" stroke="#b0b0b0" stroke-width="1"/>
+<text x="487.31" y="802" text-anchor="end" dominant-baseline="central" font-family="sans-serif" font-size="20" transform="rotate(-90 487.31 802)">2018-7</text>
+<line x1="544.56" y1="40" x2="544.56" y2="790" stroke="#b0b0b0" stroke-width="1"/>
+<text x="544.56" y="802" text-anchor="end" dominant-baseline="central" font-family="sans-serif" font-size="20" transform="rotate(-90 544.56 802)">2019-1</text>
+<line x1="600.88" y1="40" x2="600.88" y2="790" stroke="#b0b0b0" stroke-width="1"/>
+<text x="600.88" y="802" text-anchor="end" dominant-baseline="central" font-family="sans-serif" font-size="20" transform="rotate(-90 600.88 802)">2019-7</text>
+<line x1="658.12" y1="40" x2="658.12" y2="790" stroke="#b0b0b0" stroke-width="1"/>
+<text x="658.12" y="802" text-anchor="end" dominant-baseline="central" font-family="sans-serif" font-size="20" transform="rotate(-90 658.12 802)">2020-1</text>
+<line x1="714.75" y1="40" x2="714.75" y2="790" stroke="#b0b0b0" stroke-width="1"/>
+<text x="714.75" y="802" text-anchor="end" dominant-baseline="central" font-family="sans-serif" font-size="20" transform="rotate(-90 714.75 802)">2020-7</text>
+<line x1="772.00" y1="40" x2="772.00" y2="790" stroke="#b0b0b0" stroke-width="1"/>
+<text x="772.00" y="802" text-anchor="end" dominant-baseline="central" font-family="sans-serif" font-size="20" transform="rotate(-90 772.00 802)">2021-1</text>
+<line x1="828.31" y1="40" x2="828.31" y2="790" stroke="#b0b0b0" stroke-width="1"/>
+<text x="828.31" y="802" text-anchor="end" dominant-baseline="central" font-family="sans-serif" font-size="20" transform="rotate(-90 828.31 802)">2021-7</text>
+<line x1="885.56" y1="40" x2="885.56" y2="790" stroke="#b0b0b0" stroke-width="1"/>
+<text x="885.56" y="802" text-anchor="end" dominant-baseline="central" font-family="sans-serif" font-size="20" transform="rotate(-90 885.56 802)">2022-1</text>
+<line x1="941.88" y1="40" x2="941.88" y2="790" stroke="#b0b0b0" stroke-width="1"/>
+<text x="941.88" y="802" text-anchor="end" dominant-baseline="central" font-family="sans-serif" font-size="20" transform="rotate(-90 941.88 802)">2022-7</text>
+<line x1="999.12" y1="40" x2="999.12" y2="790" stroke="#b0b0b0" stroke-width="1"/>
+<text x="999.12" y="802" text-anchor="end" dominant-baseline="central" font-family="sans-serif" font-size="20" transform="rotate(-90 999.12 802)">2023-1</text>
+<line x1="1055.44" y1="40" x2="1055.44" y2="790" stroke="#b0b0b0" stroke-width="1"/>
+<text x="1055.44" y="802" text-anchor="end" dominant-baseline="central" font-family="sans-serif" font-size="20" transform="rotate(-90 1055.44 802)">2023-7</text>
+<line x1="1112.69" y1="40" x2="1112.69" y2="790" stroke="#b0b0b0" stroke-width="1"/>
+<text x="1112.69" y="802" text-anchor="end" dominant-baseline="central" font-family="sans-serif" font-size="20" transform="rotate(-90 1112.69 802)">2024-1</text>
+<line x1="1169.31" y1="40" x2="1169.31" y2="790" stroke="#b0b0b0" stroke-width="1"/>
+<text x="1169.31" y="802" text-anchor="end" dominant-baseline="central" font-family="sans-serif" font-size="20" transform="rotate(-90 1169.31 802)">2024-7</text>
+<line x1="1226.56" y1="40" x2="1226.56" y2="790" stroke="#b0b0b0" stroke-width="1"/>
+<text x="1226.56" y="802" text-anchor="end" dominant-baseline="central" font-family="sans-serif" font-size="20" transform="rotate(-90 1226.56 802)">2025-1</text>
+<line x1="1282.87" y1="40" x2="1282.87" y2="790" stroke="#b0b0b0" stroke-width="1"/>
+<text x="1282.87" y="802" text-anchor="end" dominant-baseline="central" font-family="sans-serif" font-size="20" transform="rotate(-90 1282.87 802)">2025-7</text>
+<line x1="1340.12" y1="40" x2="1340.12" y2="790" stroke="#b0b0b0" stroke-width="1"/>
+<text x="1340.12" y="802" text-anchor="end" dominant-baseline="central" font-family="sans-serif" font-size="20" transform="rotate(-90 1340.12 802)">2026-1</text>
+<line x1="1396.44" y1="40" x2="1396.44" y2="790" stroke="#b0b0b0" stroke-width="1"/>
+<text x="1396.44" y="802" text-anchor="end" dominant-baseline="central" font-family="sans-serif" font-size="20" transform="rotate(-90 1396.44 802)">2026-7</text>
+<line x1="1453.69" y1="40" x2="1453.69" y2="790" stroke="#b0b0b0" stroke-width="1"/>
+<text x="1453.69" y="802" text-anchor="end" dominant-baseline="central" font-family="sans-serif" font-size="20" transform="rotate(-90 1453.69 802)">2027-1</text>
+<line x1="1510.00" y1="40" x2="1510.00" y2="790" stroke="#b0b0b0" stroke-width="1"/>
+<text x="1510.00" y="802" text-anchor="end" dominant-baseline="central" font-family="sans-serif" font-size="20" transform="rotate(-90 1510.00 802)">2027-7</text>
+<rect x="90" y="40" width="1420" height="750" fill="none" stroke="black" stroke-width="1"/>
+<path d="M 118.00 371.46 L 127.34 524.39 L 136.98 694.31 L 146.31 681.57 L 155.96 702.81 L 165.60 713.43 L 174.94 677.32 L 184.58 728.30 L 193.92 726.17 L 203.56 675.20 L 213.21 681.57 L 222.23 700.68 L 231.88 670.95 L 241.21 687.94 L 250.85 698.56 L 260.19 683.69 L 269.83 700.68 L 279.48 683.69 L 288.81 649.71 L 298.46 681.57 L 307.79 664.58 L 317.44 643.33 L 327.08 641.21 L 335.79 645.46 L 345.44 653.95 L 354.77 649.71 L 364.42 645.46 L 373.75 632.71 L 383.40 647.58 L 393.04 670.95 L 402.38 653.95 L 412.02 653.95 L 421.35 636.96 L 431.00 607.23 L 440.64 583.86 L 449.36 632.71 L 459.00 639.09 L 468.33 554.12 L 477.98 630.59 L 487.31 598.73 L 496.96 549.88 L 506.60 605.10 L 515.94 541.38 L 525.58 588.11 L 534.92 579.61 L 544.56 543.50 L 554.21 622.09 L 562.92 617.85 L 572.56 590.23 L 581.90 564.75 L 591.54 602.98 L 600.88 552.00 L 610.52 643.33 L 620.17 600.85 L 629.50 573.24 L 639.15 624.22 L 648.48 651.83 L 658.12 602.98 L 667.77 643.33 L 676.79 581.74 L 686.44 460.67 L 695.77 477.66 L 705.42 524.39 L 714.75 405.44 L 724.40 435.18 L 734.04 520.14 L 743.37 369.33 L 753.02 384.20 L 762.35 392.70 L 772.00 426.68 L 781.64 498.90 L 790.35 513.77 L 800.00 503.15 L 809.33 509.52 L 818.98 566.87 L 828.31 530.76 L 837.96 547.75 L 847.60 541.38 L 856.94 530.76 L 866.58 539.26 L 875.92 577.49 L 885.56 590.23 L 895.21 526.51 L 903.92 469.16 L 913.56 556.25 L 922.90 615.72 L 932.54 611.47 L 941.88 539.26 L 951.52 541.38 L 961.17 626.34 L 970.50 558.37 L 980.14 607.23 L 989.48 670.95 L 999.12 611.47 L 1008.77 611.47 L 1017.48 592.36 L 1027.13 602.98 L 1036.46 639.09 L 1046.10 626.34 L 1055.44 622.09 L 1065.08 656.08 L 1074.73 609.35 L 1084.06 630.59 L 1093.71 615.72 L 1103.04 653.95 L 1112.69 656.08 L 1122.33 622.09 L 1131.35 649.71 L 1141.00 656.08 L 1150.33 598.73 L 1159.98 662.45 L 1169.31 677.32 L 1178.96 656.08 L 1188.60 641.21 L 1197.94 639.09 L 1207.58 632.71 L 1216.91 658.20 L 1226.56 639.09 L 1236.21 615.72 L 1244.92 649.71 L 1254.56 615.72 L 1263.90 600.85 L 1273.54 590.23 L 1282.87 528.64 L 1292.52 596.61 L 1302.16 607.23 L 1311.50 598.73 L 1321.14 598.73 L 1330.48 518.02 L 1340.12 537.13 L 1349.77 430.93 L 1358.48 333.22 L 1368.12 284.37 L 1377.46 186.67 L 1387.10 210.03 L 1396.44 74.09 L 1406.08 182.42 L 1415.73 382.08 L 1425.06 152.68 L 1434.71 365.08 L 1444.04 280.12 L 1453.69 747.41" fill="none" stroke="#FF9800" stroke-width="2"/>
+<path d="M 118.00 488.28 L 127.34 624.22 L 136.98 704.93 L 146.31 696.44 L 155.96 719.80 L 165.60 732.54 L 174.94 707.06 L 184.58 734.67 L 193.92 732.54 L 203.56 694.31 L 213.21 700.68 L 222.23 721.92 L 231.88 698.56 L 241.21 702.81 L 250.85 711.30 L 260.19 709.18 L 269.83 719.80 L 279.48 702.81 L 288.81 683.69 L 298.46 696.44 L 307.79 702.81 L 317.44 683.69 L 327.08 668.82 L 335.79 692.19 L 345.44 670.95 L 354.77 687.94 L 364.42 670.95 L 373.75 673.07 L 383.40 696.44 L 393.04 704.93 L 402.38 683.69 L 412.02 679.44 L 421.35 673.07 L 431.00 670.95 L 440.64 639.09 L 449.36 664.58 L 459.00 687.94 L 468.33 641.21 L 477.98 668.82 L 487.31 668.82 L 496.96 615.72 L 506.60 668.82 L 515.94 653.95 L 525.58 660.33 L 534.92 641.21 L 544.56 634.84 L 554.21 658.20 L 562.92 664.58 L 572.56 647.58 L 581.90 634.84 L 591.54 658.20 L 600.88 641.21 L 610.52 664.58 L 620.17 666.70 L 629.50 645.46 L 639.15 679.44 L 648.48 698.56 L 658.12 658.20 L 667.77 675.20 L 676.79 641.21 L 686.44 579.61 L 695.77 605.10 L 705.42 632.71 L 714.75 556.25 L 724.40 577.49 L 734.04 617.85 L 743.37 564.75 L 753.02 554.12 L 762.35 571.12 L 772.00 630.59 L 781.64 677.32 L 790.35 630.59 L 800.00 649.71 L 809.33 662.45 L 818.98 709.18 L 828.31 670.95 L 837.96 668.82 L 847.60 679.44 L 856.94 658.20 L 866.58 681.57 L 875.92 702.81 L 885.56 702.81 L 895.21 656.08 L 903.92 658.20 L 913.56 687.94 L 922.90 711.30 L 932.54 711.30 L 941.88 675.20 L 951.52 685.82 L 961.17 721.92 L 970.50 704.93 L 980.14 715.55 L 989.48 715.55 L 999.12 726.17 L 1008.77 732.54 L 1017.48 711.30 L 1027.13 719.80 L 1036.46 715.55 L 1046.10 713.43 L 1055.44 713.43 L 1065.08 721.92 L 1074.73 702.81 L 1084.06 709.18 L 1093.71 707.06 L 1103.04 717.68 L 1112.69 717.68 L 1122.33 711.30 L 1131.35 726.17 L 1141.00 728.30 L 1150.33 724.05 L 1159.98 728.30 L 1169.31 736.79 L 1178.96 726.17 L 1188.60 724.05 L 1197.94 721.92 L 1207.58 721.92 L 1216.91 730.42 L 1226.56 726.17 L 1236.21 711.30 L 1244.92 726.17 L 1254.56 736.79 L 1263.90 713.43 L 1273.54 700.68 L 1282.87 694.31 L 1292.52 709.18 L 1302.16 717.68 L 1311.50 713.43 L 1321.14 726.17 L 1330.48 702.81 L 1340.12 702.81 L 1349.77 692.19 L 1358.48 656.08 L 1368.12 685.82 L 1377.46 707.06 L 1387.10 702.81 L 1396.44 675.20 L 1406.08 679.44 L 1415.73 698.56 L 1425.06 660.33 L 1434.71 683.69 L 1444.04 636.96 L 1453.69 755.91" fill="none" stroke="#009688" stroke-width="2"/>
+<path d="M 118.00 337.18 L 127.34 415.00 L 136.98 138.01 L 146.31 199.69 L 155.96 244.55 L 165.60 281.60 L 174.94 380.91 L 184.58 244.55 L 193.92 154.30 L 203.56 190.50 L 213.21 235.57 L 222.23 215.16 L 231.88 232.65 L 241.21 190.97 L 250.85 210.45 L 260.19 221.51 L 269.83 215.16 L 279.48 166.23 L 288.81 202.74 L 298.46 181.75 L 307.79 296.42 L 317.44 268.90 L 327.08 169.78 L 335.79 222.85 L 345.44 127.57 L 354.77 215.60 L 364.42 111.28 L 373.75 230.57 L 383.40 276.11 L 393.04 185.08 L 402.38 261.26 L 412.02 221.15 L 421.35 235.88 L 431.00 260.89 L 440.64 195.84 L 449.36 141.15 L 459.00 238.67 L 468.33 275.85 L 477.98 228.05 L 487.31 295.46 L 496.96 217.27 L 506.60 276.79 L 515.94 329.77 L 525.58 290.28 L 534.92 216.80 L 544.56 292.54 L 554.21 208.39 L 562.92 214.47 L 572.56 250.86 L 581.90 272.04 L 591.54 192.27 L 600.88 294.48 L 610.52 171.49 L 620.17 298.37 L 629.50 250.29 L 639.15 325.84 L 648.48 283.88 L 658.12 219.55 L 667.77 208.02 L 676.79 242.54 L 686.44 299.76 L 695.77 323.41 L 705.42 317.60 L 714.75 293.25 L 724.40 282.18 L 734.04 271.46 L 743.37 332.08 L 753.02 323.07 L 762.35 364.06 L 772.00 453.84 L 781.64 502.98 L 790.35 353.81 L 800.00 442.94 L 809.33 383.49 L 818.98 489.11 L 828.31 418.13 L 837.96 391.37 L 847.60 401.89 L 856.94 418.13 L 866.58 457.21 L 875.92 418.92 L 885.56 469.71 L 895.21 405.79 L 903.92 479.23 L 913.56 467.72 L 922.90 498.99 L 932.54 487.02 L 941.88 444.22 L 951.52 441.22 L 961.17 500.23 L 970.50 521.53 L 980.14 485.05 L 989.48 359.50 L 999.12 496.63 L 1008.77 563.85 L 1017.48 525.80 L 1027.13 528.64 L 1036.46 485.53 L 1046.10 489.57 L 1055.44 466.65 L 1065.08 483.18 L 1074.73 443.41 L 1084.06 426.00 L 1093.71 469.35 L 1103.04 408.32 L 1112.69 415.00 L 1122.33 497.64 L 1131.35 485.75 L 1141.00 469.55 L 1150.33 525.68 L 1159.98 509.29 L 1169.31 483.18 L 1178.96 524.09 L 1188.60 516.67 L 1197.94 497.29 L 1207.58 510.01 L 1216.91 519.36 L 1226.56 497.29 L 1236.21 508.87 L 1244.92 460.03 L 1254.56 597.81 L 1263.90 522.66 L 1273.54 452.88 L 1282.87 526.57 L 1292.52 511.15 L 1302.16 541.09 L 1311.50 543.39 L 1321.14 587.67 L 1330.48 560.26 L 1340.12 550.08 L 1349.77 559.23 L 1358.48 550.01 L 1368.12 634.70 L 1377.46 672.88 L 1387.10 648.39 L 1396.44 644.38 L 1406.08 638.53 L 1415.73 626.40 L 1425.06 615.74 L 1434.71 610.07 L 1444.04 539.65 L 1453.69 366.30" fill="none" stroke="#2196F3" stroke-width="2" stroke-dasharray="2,2"/>
+<line x1="110" y1="68" x2="145" y2="68" stroke="#FF9800" stroke-width="2"/>
+<text x="155" y="68" dy="0.35em" font-family="sans-serif" font-size="20">Monthly PR Created</text>
+<line x1="110" y1="93" x2="145" y2="93" stroke="#009688" stroke-width="2"/>
+<text x="155" y="93" dy="0.35em" font-family="sans-serif" font-size="20">Monthly Subdomain Added</text>
+<line x1="110" y1="118" x2="145" y2="118" stroke="#2196F3" stroke-width="2" stroke-dasharray="2,2"/>
+<text x="155" y="118" dy="0.35em" font-family="sans-serif" font-size="20">Monthly PR Merge Rate (%)</text>
+</svg>
